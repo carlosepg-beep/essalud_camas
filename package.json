@@ -1,0 +1,41 @@
+{
+  "name": "sistema_camas",
+  "version": "1.0.0",
+  "main": "src/scheduleTask.js",
+  "bin": {
+    "sistema_camas": "src/scheduleTask.js"
+  },
+  "scripts": {
+    "start": "node src/scheduleTask.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "body-parser": "^1.20.3",
+    "chart.js": "^4.4.7",
+    "chartjs-plugin-datalabels": "^2.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "node-cron": "^3.0.3",
+    "node-fetch": "^3.3.2",
+    "node-schedule": "^2.1.1",
+    "puppeteer": "^23.7.1",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "sqlite3": "^5.1.7",
+    "xlsx": "^0.18.5"
+  },
+  "pkg": {
+    "assets": [
+      ".env"
+    ],
+    "scripts": [
+      "src/scheduleTask.js"
+    ]
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}

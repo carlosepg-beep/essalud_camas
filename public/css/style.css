@@ -1,0 +1,1658 @@
+/* Resetea los márgenes y el padding global */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgb(11, 96, 181); /* Color azul del encabezado */
+  padding: 10px 20px;
+  color: #ffffff; /* Color del texto en blanco */
+}
+
+.logo-container {
+  flex: 1;
+  cursor: pointer;
+}
+
+.header-logo {
+  height: 50px; /* Ajusta el tamaño del logo */
+}
+
+.header-title {
+  flex: 2;
+  text-align: center;
+  font-size: 35px;
+  font-weight: bold;
+}
+
+.last-update-container {
+  flex: 1;
+  text-align: right;
+  font-size: 16px;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Estilos para la pantalla de carga */
+.loading-screen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgb(27, 102, 207);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  flex-direction: column; /* Elementos organizados verticalmente */
+}
+
+.loading-content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.loading-circle {
+  width: 150px;
+  height: 150px;
+  border: 8px solid rgba(0, 0, 0, 0.1);
+  border-top: 8px solid #ffffff; /* Color del círculo */
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 20px; /* Espacio entre el círculo y el mensaje */
+  display: flex; /* Asegura que los elementos se alineen en el centro */
+  justify-content: center; /* Centra los elementos horizontalmente */
+  align-items: center; /* Centra los elementos verticalmente */
+}
+
+/*animacion de pulsacion*/
+
+.loading-image {
+  width: 390px; /* Tamaño de la imagen */
+  height: auto;
+  position: absolute;
+  border-radius: 15%;
+  top: -20%;
+  animation: pulse 2s infinite;
+}
+
+.loading-message {
+  font-size: 50px;
+  font-weight: bold;
+  color: #ffffff;
+  background-color: none;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.loading-message .sub {
+  font-size: 18px;
+  padding-top: 10px;
+}
+
+.stats-container {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
+}
+
+.stat-box {
+  border: 2px solid #0b60b5; /* Borde azul */
+  padding: 20px;
+  text-align: center;
+  width: 30%;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease; /* Añadir una transición suave para la sombra */
+  cursor: pointer; /* Mostrar el cursor de mano para indicar que es clicable */
+}
+/* Efecto de sombra azul al pasar el mouse por encima */
+.stat-box:hover {
+  box-shadow: 0 0 15px rgba(11, 96, 181, 0.6); /* Sombra azul al hacer hover */
+}
+
+/* Efecto de sombra azul al hacer clic (enfocar) */
+.stat-box:active {
+  box-shadow: 0 0 20px rgba(11, 96, 181, 0.9); /* Sombra azul más intensa al hacer clic */
+}
+
+.stat-title {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.stat-number {
+  font-size: 24px;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.stat-number i {
+  margin-left: 5px; /* Espacio entre el número y el icono */
+  font-size: 16px; /* Ajusta el tamaño del icono */
+}
+
+/* Estilo para animar la hora de actualización */
+@keyframes highlight {
+  0% {
+    color: rgb(51, 240, 51);
+  }
+  100% {
+    color: black;
+  }
+}
+
+#last-update {
+  transition: color 5s ease, font-weight 5s ease;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.last-update-container {
+  font-size: 15px; /* Cambia el valor para ajustar el tamaño según lo que prefieras */
+  font-weight: bold; /* Esto también hará que el texto sea más prominente */
+  color: #ffffff;
+}
+
+.highlight {
+  color: rgb(51, 240, 51);
+  font-weight: bold;
+}
+/*CONTENTEDOR DE TABLA DE DISTRIBUCION */
+.footer-info {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 18px;
+  font-weight: bold; /* Asegúrate de que el texto esté en negrita */
+}
+
+.blinking-underscore {
+  font-weight: bold;
+  animation: blink 1s step-start infinite;
+  display: inline;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+/* Tabla: Fondo blanco y bordes negros */
+#distribucion-camas-table {
+  border-collapse: collapse; /* Unifica los bordes */
+  width: 100%; /* Asegura que la tabla ocupe todo el espacio disponible */
+}
+
+#distribucion-camas-table th,
+#distribucion-camas-table td {
+  border: 2px solid #000000; /* Bordes negros */
+  text-align: center; /* Centra el texto */
+  padding: 8px; /* Espaciado interno */
+  background-color: #ffffff; /* Fondo blanco */
+}
+
+#distribucion-camas-table th {
+  background-color: #0b60b5; /* Fondo azul oscuro para encabezados */
+  font-weight: bold; /* Texto en negrita */
+  color: white; /* Color del texto en los encabezados */
+  font-size: 20px; /* Tamaño más grande para las cabeceras */
+}
+
+/* Estilo básico para los botones */
+.detalle-button {
+  background-color: white; /* Color de fondo predeterminado */
+  color: black; /* Color del texto */
+  border: none; /* Borde de color #4faef7 por defecto */
+  padding: 10px 20px; /* Espaciado interno */
+  border-radius: 5px; /* Bordes redondeados */
+  font-size: 16px; /* Tamaño de fuente */
+  font-weight: bold; /* Texto en negrita */
+  cursor: pointer; /* Cursor de mano al pasar el mouse */
+  transition: all 0.3s ease; /* Transición suave para los efectos */
+  display: inline-flex;
+  align-items: center; /* Centra el texto verticalmente */
+  justify-content: center; /* Centra el contenido */
+  background-image: url("/img/table.png"); /* Imagen de fondo */
+  background-size: 30px 30px; /* Tamaño del GIF */
+  background-position: left center; /* Posición del GIF */
+  background-repeat: no-repeat; /* Evita que se repita el GIF */
+  padding-left: 35px; /* Deja espacio suficiente para el GIF */
+}
+
+/* Efecto de flotado de la imagen (arriba y abajo) */
+.detalle-button:hover {
+  background-color: #4faef7; /* Fondo cuando se pasa el mouse */
+  border-color: #0b60b5; /* Bordes resaltados cuando se pasa el mouse */
+  color: #fff; /* Mantener el texto en blanco */
+  box-shadow: 0 0 10px #0b60b5; /* Efecto de resplandor */
+  transform: translateY(
+    -2px
+  ); /* Hace que el fondo "flote" levemente hacia arriba */
+  transform: translateY(-2px); /* Hacia arriba */
+  transition: transform 0.3s ease-in-out; /* Transición suave */
+}
+
+/* Efecto al hacer clic en el botón */
+.detalle-button:active {
+  background-color: #0b60b5; /* Fondo de color #0b60b5 cuando se hace clic */
+  border-color: #0b60b5; /* Bordes de color #0b60b5 cuando se hace clic */
+  color: white; /* Mantener el texto en blanco */
+}
+
+/* Estilo del Modal */
+
+/* Estilo del Modal */
+.modal {
+  display: none; /* Oculto por defecto */
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0, 0, 0, 0.5); /* Fondo transparente oscuro */
+}
+
+/* Contenido del Modal */
+.modal-content {
+  background-color: white;
+  margin: 10% auto;
+  padding: 20px;
+  border: 2px solid black;
+  width: 30%;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2); /* Sombra ligera */
+  border-radius: 5px; /* Bordes redondeados */
+  position: relative; /* Para permitir posicionar elementos dentro de ella */
+}
+
+/* Centrar el título de la ventana modal */
+.modal-content h3 {
+  text-align: center; /* Centra el texto del título */
+  font-size: 32px; /* Aumenta el tamaño de la fuente */
+  font-weight: bold; /* Texto en negrita */
+  color: #0b60b5; /* Color de texto azul */
+  padding-left: 20px; /* Dejar espacio suficiente para el título */
+}
+
+/* Estilo de la imagen en la esquina superior derecha */
+.modal-logo {
+  position: absolute; /* Posición absoluta para que se quede en la esquina */
+  top: 10px; /* Mantenerlo en la parte superior */
+  right: 10px; /* Colocarlo en la esquina derecha */
+  width: 50px; /* Tamaño de la imagen */
+  height: auto;
+  opacity: 0;
+  animation: aparecer 1s forwards; /* Animación de aparición */
+}
+
+/* Animación de entrada tipo aparecer */
+@keyframes aparecer {
+  0% {
+    opacity: 0; /* Comienza invisible */
+  }
+  100% {
+    opacity: 1; /* Se vuelve completamente visible */
+  }
+}
+
+/* Estilo del icono de cierre (X) */
+.close-button {
+  color: #0b60b5; /* Color rojo para el icono */
+  font-size: 2em; /* Tamaño más grande */
+  font-weight: bold;
+  cursor: pointer;
+  position: absolute; /* Posición absoluta para la "X" */
+  top: 10px; /* Posición en la parte superior */
+  right: 10px; /* Posición en la parte derecha */
+  padding-right: 10px;
+  transition: transform 0.2s ease-in-out, color 0.3s ease; /* Transición suave */
+}
+
+/* Cambio de color de la "X" al pasar el mouse */
+.close-button:hover {
+  color: black; /* Cambio de color al pasar el mouse */
+}
+
+/* Animación de latido para el icono de cierre */
+@keyframes latido {
+  0% {
+    transform: scale(1); /* Estado normal */
+  }
+  50% {
+    transform: scale(1.2); /* Expande el tamaño */
+  }
+  100% {
+    transform: scale(1); /* Vuelve al tamaño original */
+  }
+}
+
+#detalle-disponibles-table {
+  border-collapse: collapse; /* Unifica los bordes */
+  width: 100%; /* Asegura que la tabla ocupe todo el espacio disponible */
+}
+
+#detalle-disponibles-table th,
+#detalle-disponibles-table td {
+  border: 2px solid #000000; /* Bordes negros para todas las celdas */
+  text-align: center; /* Centra el texto */
+  padding: 8px; /* Espaciado interno */
+  background-color: #ffffff; /* Fondo blanco para las celdas */
+}
+
+#detalle-disponibles-table th {
+  background-color: #0b60b5; /* Fondo azul oscuro para encabezados */
+  color: white; /* Texto en blanco para los encabezados */
+  font-weight: bold; /* Texto en negrita */
+  font-size: 20px; /* Tamaño más grande para las cabeceras */
+}
+
+/* Fila del pie de tabla */
+
+#distribucion-camas-table thead th {
+  background-color: #0b60b5; /* Fondo azul oscuro */
+  color: white; /* Texto blanco */
+  font-weight: bold; /* Texto en negrita */
+  text-align: center;
+  padding: 8px;
+}
+
+#distribucion-camas-table tfoot tr {
+  background-color: #d9e8fb; /* Azul claro */
+  font-weight: bold;
+}
+
+#distribucion-camas-table tfoot td {
+  background-color: #0b60b5; /* Mismo fondo que la cabecera */
+  color: white; /* Mismo color de texto que la cabecera */
+  font-weight: bold; /* Texto en negrita */
+  text-align: center; /* Texto centrado */
+  border: 2px solid #000; /* Bordes negros */
+  padding: 8px;
+}
+
+/* Estilo del botón cuando está seleccionado */
+.filter-button.selected {
+  background-color: #4faef7; /* Fondo cuando está seleccionado */
+  color: white; /* Texto en blanco */
+}
+
+/*aqui terminan los estilos de distribucion de camas DEL BLOQUE A*/
+
+/*EDICION DE SEPARACION DE BLOQUES*/
+
+/* Contenedor principal para los Bloques A y B */
+.bloques-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 50px; /* Espacio entre tablas */
+  margin-top: 20px;
+  width: 100%; /* Asegura que ocupe todo el ancho */
+}
+
+/* Estilo para cada bloque individual */
+.bloque {
+  flex: 1;
+  max-width: 98%; /* Máximo ancho ajustado */
+  padding: 0; /* Elimina cualquier padding */
+  margin: 0; /* Elimina cualquier margen */
+}
+
+/* Tablas dentro de cada bloque */
+.bloque table {
+  width: 100%; /* Ajusta al ancho del contenedor del bloque */
+  border-collapse: collapse; /* Unifica los bordes */
+  max-width: 100%;
+}
+
+.bloque table th,
+.bloque table td {
+  border: 2px solid #000000; /* Bordes negros */
+  text-align: center; /* Centra el texto */
+  padding: 8px; /* Espaciado interno */
+  background-color: #ffffff; /* Fondo blanco */
+}
+
+/* Encabezado */
+.bloque table th {
+  background-color: #0b60b5; /* Fondo azul oscuro */
+  color: white; /* Texto en blanco */
+  font-weight: bold; /* Negrita para el encabezado */
+  font-size: 20px; /* Tamaño de fuente mayor para los encabezados */
+}
+
+/* Pie de tabla (Total de camas) */
+.bloque table tfoot tr {
+  background-color: #d9e8fb; /* Azul claro */
+  font-weight: bold;
+}
+
+.bloque table tfoot td {
+  background-color: #0b60b5; /* Fondo azul oscuro del pie de tabla */
+  color: white; /* Texto en blanco */
+  font-weight: bold; /* Negrita para el pie */
+  text-align: center; /* Texto centrado */
+  border: 2px solid #000; /* Bordes negros */
+  padding: 8px;
+}
+
+/*FIN DE EDICION DE SEPARACION DE BLOQUES*/
+
+/* Estilos para las tablas de información de camas */
+.table-container {
+  margin: 20px 0;
+  padding: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 5px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+table th,
+table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+table th {
+  background-color: rgb(11, 96, 181);
+  color: #ffffff;
+  font-weight: bold;
+}
+
+table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+h2 {
+  background-color: rgb(11, 96, 181);
+  color: #ffffff;
+  padding: 10px;
+  border-radius: 5px 5px 0 0;
+  text-align: center;
+}
+
+.filter-buttons-container {
+  position: relative;
+  display: flex;
+  gap: 10px;
+}
+
+.image-overlay {
+  position: absolute;
+  opacity: 0;
+  transition: opacity 2s ease;
+  pointer-events: none; /* Esto evita que interfiera con los botones */
+}
+
+#overlay-image {
+  width: 100px; /* Ajusta el tamaño según tus necesidades */
+}
+
+.filter-button {
+  background-color: #ffffff; /* Color azul */
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.3s, box-shadow 0.3s;
+  position: relative; /* Necesario para posicionar la imagen */
+  overflow: hidden; /* Evita que la imagen se desborde */
+}
+.filter-button:hover {
+  background-color: #084a8a; /* Color azul oscuro al pasar el ratón */
+  box-shadow: 0 0 10px #084a8a; /* Sombra azul al pasar el ratón */
+}
+
+/* Botón de filtro */
+.filter-button {
+  position: relative;
+  background-color: #ffffff; /* Fondo blanco siempre */
+  color: #007bff; /* Texto azul */
+  border: 2px solid #007bff; /* Borde azul */
+  padding: 15px 10px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+  text-align: center;
+  width: 180px; /* Ajusta el tamaño del cuadro del botón */
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Cambios en el botón al hacer hover */
+.filter-button:hover {
+  box-shadow: 0 0 15px #007bff; /* Sombra del borde en azul */
+  border-color: #0056b3; /* Cambia el borde a un azul más oscuro */
+  background-color: #ffffff; /* Mantiene el fondo blanco */
+}
+
+/* Estilo de la imagen dentro del botón */
+.filter-image {
+  display: block;
+  margin: 10px auto 0; /* Espacio superior de la imagen para centrarla */
+  width: 80%; /* Ajusta el ancho para que se mantenga dentro del botón */
+  height: auto; /* Mantiene la proporción de la imagen */
+  transition: filter 0.3s ease-in-out; /* Transición para el cambio de imagen estática a GIF */
+}
+
+/* Contenedor principal de los botones */
+.filter-buttons-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+/* Contenedor individual del botón y la imagen */
+.filter-button-wrapper {
+  position: relative;
+  text-align: center;
+  padding: 10px;
+  border: 2px solid #007bff; /* Borde azul */
+  border-radius: 5px;
+  width: 180px; /* Ajusta el tamaño del cuadro */
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Contenedor de la imagen */
+.image-container {
+  margin-top: 10px; /* Espacio entre texto y la imagen */
+}
+/* Estilo base para todas las imágenes */
+.image-container img {
+  width: 100px; /* Tamaño base */
+
+  border-radius: 5px;
+  transition: transform 0.3s ease; /* Añadir animación suave */
+}
+
+/* Mostrar imagen al pasar el mouse sobre el botón */
+.filter-button:hover + .image-container {
+  display: block; /* Muestra el contenedor de la imagen */
+}
+
+.filter-button:hover + .image-container img {
+  opacity: 1; /* Aparece con una animación suave */
+}
+
+/* Ajuste específico para filter2 (Pediatría) */
+#filter2 .image-container img {
+  width: 110px !important; /* Aumenta el tamaño de pediatría */
+  height: 110px !important;
+}
+
+/* Ajuste específico para filter3 (Obstetricia) y filter4 (Salud Mental) */
+#filter3 .image-container img,
+#filter4 .image-container img {
+  width: 80px !important; /* Reduce el tamaño para obstetricia y salud mental */
+  height: 90px !important;
+}
+
+.search-bar-ocupadas {
+  margin: 10px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.search-bar-ocupadas input {
+  padding: 12px;
+  width: 800px;
+  border: 2px solid #007bff;
+  border-radius: 5px;
+}
+
+.search-bar-ocupadas button {
+  padding: 8px 15px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease; /* Añade una transición suave */
+}
+
+.search-bar-ocupadas button:hover {
+  background-color: #0056b3;
+}
+
+/* Estilo para resaltar coincidencias */
+mark {
+  background-color: yellow;
+  color: black;
+  font-weight: bold;
+}
+
+.search-bar {
+  margin: 10px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.search-bar input {
+  padding: 8px;
+  width: 300px;
+  border: 1px solid #007bff;
+  border-radius: 5px;
+}
+
+.search-bar button {
+  padding: 8px 15px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.search-bar button:hover {
+  background-color: #0056b3;
+}
+
+/* General para dispositivos con ancho menor a 768px */
+@media screen and (max-width: 768px) {
+  body {
+    margin: 10px;
+    font-size: 14px; /* Reduce el tamaño de fuente */
+  }
+
+  .main-header {
+    flex-direction: column; /* Cambia a orientación vertical */
+    align-items: center;
+    text-align: center;
+  }
+
+  .header-logo {
+    height: 40px; /* Reduce el tamaño del logo */
+  }
+
+  .header-title {
+    font-size: 24px; /* Reduce el tamaño del título */
+  }
+
+  .last-update-container {
+    text-align: center;
+    font-size: 12px; /* Reduce el tamaño de la fuente */
+    margin-top: 10px;
+  }
+
+  .stats-container {
+    flex-direction: column; /* Cambia a orientación vertical */
+    gap: 10px; /* Espaciado entre las cajas */
+  }
+
+  .stat-box {
+    width: 100%; /* Haz que las cajas ocupen todo el ancho */
+    font-size: 14px;
+  }
+
+  .filter-buttons-container {
+    flex-direction: column; /* Cambia los botones a columna */
+    gap: 15px; /* Espaciado más grande entre botones */
+  }
+
+  .filter-button {
+    width: 100%; /* Ocupa todo el ancho del contenedor */
+    font-size: 14px; /* Ajusta el tamaño del texto */
+  }
+
+  .image-container img {
+    width: 80px; /* Reduce el tamaño de las imágenes */
+    height: auto;
+  }
+
+  .table-container {
+    padding: 10px; /* Reduce el padding */
+  }
+
+  table th,
+  table td {
+    padding: 5px; /* Reduce el padding en las celdas */
+    font-size: 12px; /* Reduce el tamaño de fuente */
+  }
+
+  h2 {
+    font-size: 18px; /* Reduce el tamaño del encabezado */
+  }
+}
+
+/* Más específico para dispositivos con ancho menor a 480px (teléfonos pequeños) */
+@media screen and (max-width: 480px) {
+  .header-title {
+    font-size: 18px; /* Reduce aún más el tamaño del título */
+  }
+
+  .stats-container {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .stat-box {
+    font-size: 12px; /* Fuente más pequeña para estadísticas */
+  }
+
+  .filter-button {
+    font-size: 12px; /* Fuente más pequeña para los botones */
+    padding: 8px 10px; /* Menor padding */
+  }
+
+  .search-bar input {
+    width: 100%; /* Ocupa todo el ancho disponible */
+    font-size: 12px;
+  }
+
+  .search-bar button {
+    font-size: 12px;
+    padding: 5px 10px;
+  }
+
+  .table-container {
+    margin: 10px 0; /* Reduce los márgenes */
+  }
+
+  table th,
+  table td {
+    font-size: 10px; /* Fuente más pequeña en tablas */
+    padding: 4px; /* Menor espacio en celdas */
+  }
+}
+
+/* Estilos para pantallas más pequeñas (menores a 768px) */
+@media screen and (max-width: 768px) {
+  body {
+    margin: 5px;
+    font-size: 14px;
+  }
+
+  .main-header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 10px;
+  }
+
+  .header-logo {
+    height: 40px;
+  }
+
+  .header-title {
+    font-size: 24px;
+    margin-top: 5px;
+  }
+
+  .last-update-container {
+    font-size: 12px;
+    margin-top: 5px;
+  }
+
+  .stats-container {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%; /* Para que ocupen todo el ancho */
+  }
+
+  .stat-box {
+    width: 100%; /* Ocupa todo el ancho del contenedor */
+    font-size: 16px;
+    padding: 15px;
+  }
+
+  .filter-buttons-container {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%; /* Para que ocupe todo el ancho */
+  }
+
+  .filter-button {
+    width: 100%; /* Botón a lo ancho de la pantalla */
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  /* Tablas responsivas */
+  .bloques-container {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .bloque {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  /* Encabezados de tablas en dispositivos móviles */
+  .bloque table th {
+    font-size: 14px;
+    padding: 6px;
+  }
+
+  .bloque table td {
+    font-size: 12px;
+    padding: 4px;
+  }
+
+  .bloque table tfoot td {
+    font-size: 14px;
+    padding: 6px;
+  }
+}
+
+/* Estilos para dispositivos aún más pequeños (480px y menores) */
+@media screen and (max-width: 480px) {
+  .header-title {
+    font-size: 18px;
+  }
+
+  .last-update-container {
+    font-size: 10px;
+  }
+
+  .stats-container {
+    gap: 8px;
+  }
+
+  .stat-box {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .filter-button {
+    font-size: 12px;
+    padding: 8px;
+  }
+
+  .search-bar {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .search-bar input {
+    width: 100%;
+    font-size: 12px;
+    margin-bottom: 10px;
+  }
+
+  .search-bar button {
+    font-size: 12px;
+    padding: 5px;
+  }
+
+  .bloques-container {
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+  }
+
+  .bloque {
+    width: 100%;
+    margin: 0 auto; /* Centrar el bloque */
+    width: 100%; /* Asegura que el bloque también ocupe todo el ancho */
+  }
+
+  .bloque table th,
+  .bloque table td,
+  .bloque table tfoot td {
+    font-size: 10px;
+    padding: 4px;
+  }
+
+  /* Ocultar detalles adicionales para simplificar en dispositivos pequeños */
+  .detalle-button {
+    font-size: 12px;
+    padding: 5px 10px;
+    background-size: 20px 20px; /* Redimensiona el ícono */
+  }
+
+  /* Ajustes específicos de tablas */
+  .bloque table {
+    font-size: 12px;
+    border-spacing: 0;
+    padding: 0;
+  }
+
+  /* Esconder imágenes de fondo para optimizar en pantallas pequeñas */
+  .detalle-button {
+    background-image: none;
+  }
+}
+
+/*BOTONES BLOQUE A,B,C*/
+
+/* Contenedor para los botones de los bloques */
+.block-buttons-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  gap: 20px; /* Espaciado entre los botones */
+}
+
+/* Estilo básico para los botones de bloques */
+.block-button {
+  background-color: #ffffff; /* Fondo blanco */
+  color: #007bff; /* Texto azul */
+  border: 2px solid #007bff; /* Borde azul */
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+/* Cambios en el botón al pasar el mouse */
+.block-button:hover {
+  background-color: #084a8a; /* Fondo azul oscuro */
+  color: #ffffff; /* Texto blanco */
+  box-shadow: 0 0 10px #084a8a; /* Sombra azul */
+}
+
+/* Asegurar consistencia en pantallas pequeñas */
+@media screen and (max-width: 768px) {
+  .block-buttons-container {
+    flex-direction: column; /* Los botones se apilan en columna */
+    gap: 10px; /* Reducir el espacio entre botones */
+  }
+}
+
+.filter-buttons-container {
+  margin-bottom: 20px; /* Ajusta este valor para mayor o menor separación */
+}
+
+.table-container {
+  margin-top: 20px; /* Añade espacio superior a las tablas */
+}
+
+.stats-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 80px; /* Espaciado entre elementos */
+}
+
+.stat-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.central-icon {
+  width: 120px; /* Ajusta el tamaño de la imagen */
+  height: auto;
+  animation: float 3s ease-in-out infinite; /* Aplica la animación */
+}
+
+/* Animación de flotación */
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px); /* Sube ligeramente */
+  }
+  100% {
+    transform: translateY(0); /* Regresa a la posición original */
+  }
+}
+
+/* Estilo general para tablas */
+table {
+  width: 100%;
+  border-collapse: collapse; /* Elimina espacios entre bordes */
+  background-color: white; /* Fondo blanco */
+  font-family: Arial, sans-serif; /* Fuente legible */
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+/* Bordes de las celdas */
+table th,
+table td {
+  border: 2px solid black; /* Bordes negros más gruesos */
+  padding: 10px; /* Espaciado interno */
+  text-align: center; /* Centra el texto */
+}
+
+/* Estilo del encabezado de la tabla */
+table thead th {
+  background-color: #0b60b5; /* Fondo gris claro */
+  font-weight: bold; /* Texto en negrita */
+  text-transform: uppercase; /* Texto en mayúsculas */
+  border-bottom: 3px solid black; /* Borde inferior más grueso */
+}
+
+/* Filas alternadas para el cuerpo de la tabla */
+table tbody tr:nth-child(odd) {
+  background-color: #f9f9f9; /* Fondo gris claro */
+}
+
+table tbody tr:nth-child(even) {
+  background-color: white; /* Fondo blanco */
+}
+
+/* Hover para las filas */
+table tbody tr:hover {
+  background-color: #e6f7ff; /* Fondo azul claro al pasar el mouse */
+}
+
+/* Pie de tabla */
+table tfoot td {
+  font-weight: bold;
+  border-top: 3px solid black; /* Borde superior más grueso */
+  background-color: #f2f2f2; /* Fondo gris claro */
+}
+
+/* Estilo para los botones de bloques */
+.block-button {
+  background-color: #ffffff; /* Fondo blanco */
+  color: #007bff; /* Texto azul */
+  border: 2px solid #007bff; /* Borde azul */
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Botón activo (seleccionado) */
+.block-button.active {
+  background-color: #084a8a; /* Fondo azul oscuro */
+  color: #ffffff; /* Texto blanco */
+}
+
+/* Botón al pasar el mouse */
+.block-button:hover {
+  background-color: #084a8a; /* Fondo azul oscuro */
+  color: #ffffff; /* Texto blanco */
+}
+
+.bloque-selector {
+  padding: 8px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin: 10px;
+  background-color: white;
+}
+
+#bloque-selector {
+  padding: 10px;
+  font-size: 16px;
+  border: 2px solid #007bff; /* Borde azul */
+  border-radius: 5px;
+  transition: border-color 0.3s, background-color 0.3s; /* Transición */
+}
+
+#bloque-selector:focus {
+  border-color: #004085; /* Azul oscuro al enfocar */
+  background-color: #f8f9fa; /* Color de fondo más claro */
+}
+
+.filtros-bloques {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 100px; /* Espacio entre los elementos */
+  margin-top: 20px;
+  padding: 10px; /* Espaciado interno */
+  background-color: #ffffff; /* Color de fondo claro */
+  border-radius: 8px; /* Bordes redondeados */
+  border: 1px solid #ddd; /* Borde gris */
+}
+
+label {
+  font-weight: bold; /* Negrita para las etiquetas */
+}
+
+select {
+  padding: 8px; /* Espaciado interno para los selectores */
+  border: 1px solid #007bff; /* Borde azul */
+  border-radius: 5px; /* Bordes redondeados */
+  font-size: 16px; /* Tamaño de la fuente */
+  transition: border-color 0.3s ease; /* Transición suave para el borde */
+}
+
+select:focus {
+  border: 1px solid #007bff; /* Borde azul */
+  background-color: #ffffff; /* Color de fondo al enfocar */
+}
+
+.filter-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.filter-selector {
+  padding: 10px;
+  font-size: 16px;
+  border: 4px solid #007bff; /* Borde azul */
+  border-radius: 5px;
+  transition: border-color 0.3s, background-color 0.3s; /* Transición */
+}
+
+#clear-filters {
+  background-color: #ffffff; /* Fondo blanco */
+  color: black; /* Color del texto */
+  border: 2px solid #007bff; /* Borde azul si deseas */
+  border-radius: 5px; /* Bordes redondeados */
+  padding: 10px 15px; /* Espaciado interno del botón */
+  cursor: pointer; /* Cambiar cursor al pasar por encima */
+  font-weight: bold; /* Negrita para el texto del botón */
+  transition: background-color 0.3s, border-color 0.3s; /* Transiciones suaves para el hover */
+}
+
+#clear-filters:hover {
+  box-shadow: 0 0 40px rgba(11, 96, 181, 0.6); /* Sombra azul al hacer hover */
+}
+
+#clear-filters img {
+  width: 140px; /* Ajusta el tamaño de la imagen */
+  height: 60px;
+  align-items: center;
+}
+
+.filtros-organizacion {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Modal genérico */
+.modal {
+  display: none; /* Oculto por defecto */
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0, 0, 0, 0.5); /* Fondo semitransparente */
+}
+
+.modal-content-g {
+  background-color: black;
+  margin: 10% auto;
+  padding: 20px;
+  border-radius: 5px;
+  max-width: 500px;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.modal-title {
+  background-color: black;
+  color: white;
+}
+.close-button-g {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  font-size: 30px;
+  color: #ffffff;
+  font-size: 2em; /* Tamaño más grande */
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.close-button-g:hover {
+  color: #00f2c6;
+}
+
+.modal-content-g img {
+  margin-bottom: 20px;
+  max-height: 200px;
+  object-fit: contain;
+}
+
+/* Cambiar el color de la fuente del modal-message */
+#filter-modal #modal-message {
+  color: #ffffff; /* Cambia este color según lo que necesites */
+  font-size: 16px; /* Cambiar tamaño de la fuente, opcional */
+  font-family: Arial, sans-serif; /* Cambiar la fuente, opcional */
+  text-align: center; /* Centrar el texto, si lo necesitas */
+  font-weight: bold;
+}
+
+/* Estilo para el Bloque Todos */
+#bloque-todos {
+  display: none; /* Oculto por defecto */
+}
+
+#distribucion-camas-table-todos th,
+#distribucion-camas-table-todos td {
+  border: 2px solid #000000; /* Bordes negros */
+  text-align: center; /* Centra el texto */
+  padding: 8px; /* Espaciado interno */
+  background-color: #ffffff; /* Fondo blanco */
+}
+
+#distribucion-camas-table-todos th {
+  background-color: #0b60b5; /* Fondo azul oscuro */
+  color: white; /* Texto en blanco */
+  font-weight: bold; /* Negrita para el encabezado */
+  font-size: 20px; /* Tamaño de fuente mayor para los encabezados */
+}
+
+#distribucion-camas-table-todos tfoot td {
+  background-color: #0b60b5; /* Fondo azul oscuro del pie de tabla */
+  color: white; /* Texto en blanco */
+  font-weight: bold; /* Negrita para el pie */
+  text-align: center; /* Texto centrado */
+  border: 2px solid #000; /* Bordes negros */
+  padding: 8px;
+}
+.header-info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.img-chart {
+  display: flex;
+  justify-content: center; /* Centra horizontalmente */
+  align-items: left; /* Centra verticalmente */
+  padding: 0%;
+}
+
+.img-chart img {
+  width: 160px; /* Ajusta el ancho de la imagen */
+  height: 160px; /* Ajusta la altura de la imagen */
+  cursor: pointer;
+}
+
+.notification {
+  position: fixed;
+  top: 110px; /* Ajusta la distancia desde la parte superior */
+  left: 50%; /* Posiciona el centro de la notificación en el centro de la pantalla */
+  transform: translateX(
+    -50%
+  ); /* Mueve la notificación hacia la izquierda para centrarla */
+  background-color: #6863f7;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+}
+
+.notification.show {
+  opacity: 1;
+}
+
+.chart-container {
+  width: 100%; /* Ajusta el ancho del contenedor */
+  max-width: 700px; /* Ancho máximo del contenedor */
+  height: 800px; /* Altura del contenedor */
+  margin: 20px auto; /* Centra el contenedor horizontalmente y añade margen superior e inferior */
+  padding: 30px; /* Añade padding interno */
+  background-color: transparent; /* Fondo transparente */
+  border-radius: 10px; /* Bordes redondeados */
+  text-align: center; /* Centra el contenido del contenedor */
+}
+
+.chart-title {
+  font-size: 18px; /* Tamaño de la fuente */
+  font-weight: bold; /* Negrita */
+  margin-bottom: 10px; /* Espacio inferior */
+  color: #0b60b5; /* Color del texto */
+}
+
+#availabilityChart {
+  width: 50px; /* Ajusta el ancho del canvas */
+  height: 50px; /* Ajusta la altura automáticamente */
+}
+
+/* ...existing code... */
+
+.charts-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.chart-row {
+  display: flex;
+  flex-wrap: wrap; /* Allow wrapping for responsiveness */
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1400px; /* Aumentar el ancho máximo */
+}
+
+.chart-container {
+  width: 100%;
+  max-width: 700px; /* Aumentar el ancho máximo */
+  height: 800px; /* Duplicar la altura */
+  margin: 20px;
+  padding: 30px;
+  background-color: transparent; /* Fondo transparente */
+  border-radius: 10px;
+  align-items: center;
+  text-align: center;
+}
+
+.chart-container-pastel {
+  width: 50%;
+  max-width: 300px; /* Aumentar el ancho máximo */
+  height: 100px;
+  padding: 20px;
+  padding-top: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centra el contenido horizontalmente */
+  background-color: #ffffff;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* Reduce the size of the specific charts by 30% */
+.chart-container.frequency-chart,
+.chart-container-pastel.availability-chart {
+  max-width: 300px; /* Reduce width by 30% */
+  height: 300px; /* Reduce height by 30% */
+}
+
+/* Increase the width of the frequency chart by 20% */
+.chart-container.frequency-chart {
+  max-width: 900px; /* Increase width by 20% */
+  padding-top: 50px;
+  align-items: center;
+  margin: 0; /* Remove margin */
+  box-shadow: none; /* Remove shadow effect */
+}
+
+/* Adjust the "Camas Disponibles por Gerencia" chart */
+.chart-container-pastel.availability-chart {
+  margin: 0; /* Remove margin */
+  box-shadow: none; /* Remove shadow effect */
+  height: auto; /* Allow height to adjust based on content */
+}
+
+/* Adjust the "Últimas Camas Habilitadas" container */
+.real-time-data-container {
+  width: 100%;
+  max-width: 500px; /* Adjust width */
+  padding: 20px;
+  background-color: #ffffff;
+  border: 2px solid #0b60b5;
+  border-radius: 10px;
+  text-align: center;
+  position: relative;
+  height: auto; /* Allow height to adjust based on content */
+}
+
+/* Responsive styles for mobile view */
+@media screen and (max-width: 768px) {
+  .chart-container,
+  .chart-container-pastel,
+  .real-time-data-container {
+    max-width: 100%; /* Full width for mobile */
+    height: auto; /* Adjust height based on content */
+    margin: 10px 0; /* Reduce margin */
+  }
+
+  .chart-row {
+    flex-direction: column; /* Stack charts vertically */
+    align-items: center; /* Center align charts */
+  }
+}
+
+/* ...existing code... */
+
+.chart-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #0b60b5;
+}
+
+#availabilityChart {
+  width: 100%;
+  max-width: 300px; /* Reduce el tamaño máximo del gráfico de pastel */
+  height: auto;
+}
+
+#frequencyPolygonChart {
+  width: 100%;
+  max-width: 800px; /* Reduce el tamaño máximo del gráfico de pastel */
+  height: auto;
+}
+
+#barChart {
+  width: 100%;
+  height: auto;
+}
+
+.chart-container:hover {
+  transform: none; /* Elimina el efecto de crecimiento al pasar el mouse */
+  transition: none; /* Elimina la transición */
+}
+
+/* ...existing code... */
+
+.real-time-data-container {
+  margin: 20px;
+  padding: 20px;
+  background-color: #ffffff;
+  border: 2px solid #0b60b5;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  position: relative;
+  height: 100%; /* Asegura que el contenedor llene todo el espacio disponible */
+}
+
+.real-time-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #0b60b5;
+}
+
+.ultimas-camas-habilitadas {
+  margin-bottom: 10px;
+  max-height: calc(
+    100% - 60px
+  ); /* Ajusta la altura máxima para llenar el contenedor */
+  overflow-y: auto; /* Añadir scroll si el contenido excede la altura */
+}
+
+.cama-item {
+  margin: 5px 0;
+  font-size: 16px;
+  padding: 10px;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.cama-item.enabled {
+  background-color: #d4edda; /* Fondo verde claro para camas habilitadas */
+  border-left: 5px solid #28a745; /* Borde verde más oscuro para mayor visibilidad */
+}
+
+.cama-item.occupied {
+  background-color: #f8d7da; /* Fondo rojo claro para camas ocupadas */
+  border-left: 5px solid #dc3545; /* Borde rojo más oscuro para mayor visibilidad */
+}
+
+.cama-item:nth-child(odd) {
+  background-color: #e6f7ff; /* Fondo azul claro para filas impares */
+}
+
+.cama-item:nth-child(even) {
+  background-color: #ffffff; /* Fondo blanco para filas pares */
+}
+
+.cama-item:hover {
+  background-color: #d9e8fb; /* Fondo azul claro al pasar el mouse */
+}
+
+.real-time-animation {
+  font-size: 16px;
+  font-weight: bold;
+  color: #0b60b5;
+  margin-top: 10px;
+}
+
+.blinking-underscore {
+  animation: blink 1s step-start infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+/* Animación de actualización */
+@keyframes updateHighlight {
+  0% {
+    background-color: #ffff99; /* Fondo amarillo claro */
+  }
+  100% {
+    background-color: transparent; /* Fondo transparente */
+  }
+}
+
+.cama-item.update {
+  animation: updateHighlight 1s ease-in-out;
+}
+
+/* ...existing code... */
+
+/* ...existing code... */
+
+.color-criteria-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin: 20px 0;
+  padding: 10px;
+}
+
+.color-criteria {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.color-box {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%; /* Make the shape circular */
+  display: inline-block;
+}
+
+.logout-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: 20px;
+  border: none;
+}
+.logout-button{
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  justify-content: center;
+  text-align: center;
+  position: relative; /* Necesario para el pseudo-elemento */
+}
+.logout-button a{
+  color: #fff;
+  cursor: pointer;
+  justify-content: center;
+  text-align: center;
+  background-color: transparent; /* Sin color de fondo */
+  border: none;
+  position: relative; /* Necesario para el pseudo-elemento */
+}
+
+.logout-icon {
+  width: 80px; /* Ajusta el tamaño del icono */
+  height: auto; /* Ajusta el tamaño del icono */
+  align-items: center;
+  animation: float 3s ease-in-out infinite; /* Aplica la animación de flotación */
+}
+/* Animación de flotación */
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px); /* Sube ligeramente */
+  }
+  100% {
+    transform: translateY(0); /* Regresa a la posición original */
+  }
+}
+/* Pseudo-elemento para mostrar el mensaje "Cerrar sesión" */
+.logout-button:hover::after {
+  content: "Cerrar sesión";
+  position: absolute;
+  bottom: -30px; /* Ajusta la posición vertical */
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #0b60b5; /* Fondo azul */
+  color: #fff; /* Texto blanco */
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 14px;
+  white-space: nowrap; /* Evita que el texto se divida en varias líneas */
+  opacity: 0;
+  animation: fadeIn 0.3s forwards; /* Aplica la animación de aparición */
+}
+
+/* Animación de aparición */
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+.welcome-message {
+  font-size: 18px;
+  font-weight: bold;
+  color: #0b60b5;
+}
+
+/* ...existing code... */

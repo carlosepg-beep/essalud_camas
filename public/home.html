@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Disponibilidad de Camas</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <DIV>
+   
+    <!-- Contenido principal del sitio web -->
+    <header class="main-header">
+      <div class="logo-container">
+        <img src="/img/logo.png" alt="Logo" class="header-logo"/>
+      </div>
+      <h1 class="header-title">DISPONIBILIDAD DE CAMAS</h1>
+      <div class="last-update-container">
+        <span>ACTUALIZADO: </span>
+        <span id="last-update"></span>
+      </div>
+    </header>
+    <div class="header-info">
+      <div class="img-chart">
+        <img src="/img/chart.gif" alt="Gráfico de Camas" id="chart-image" />
+      </div>
+      
+      <div class="footer-info">
+        <span id="typing-text"></span><span class="blinking-underscore">_</span>
+      </div>
+
+    </div>
+    <div class="notification" id="notification">
+      Haga click en el gráfico para volver al menú principal
+    </div>
+
+    <div class="stats-container">
+      <div class="stat-box">
+        <div class="stat-title">Total de Camas</div>
+        <div class="stat-number" id="total-camas">0</div>
+      </div>
+
+      <div class="stat-box" id="camas-ocupadas">
+        <div class="stat-title">Camas Ocupadas</div>
+        <div class="stat-number">
+          <span id="total-ocupadas">0</span>
+          <i id="ocupadas-icon"></i>
+        </div>
+      </div>
+
+      <div class="stat-box" id="camas-disponibles">
+        <div class="stat-title">Camas Disponibles</div>
+        <div class="stat-number">
+          <span id="total-disponibles">0</span>
+          <i id="disponibles-icon"></i>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Botones para filtros adicionales con imágenes siempre visibles -->
+    <div class="filtros-bloques">
+      <div class="filtros-organizacion">
+        <label for="filter-selector"></label>
+        <select id="filter-selector">
+            <option value="">--Seleccione un filtro--</option>
+            <option value="adulto">Adulto</option>
+            <option value="pediatria">Pediatría</option>
+            <option value="obstetricia">Obstetricia</option>
+        </select>
+      
+        <div class="filter-info">
+          <strong>Filtro Seleccionado:</strong> <span id="selected-filter">Ninguno</span>
+        </div>
+      </div>
+     
+    
+      <div class="clear-filters-container">
+        <button id="clear-filters"><img src="/img/restart.gif" alt=""><br><a>REINICIAR FILTROS</a></button>
+      </div>
+    
+      <div class="selector-container">
+        <label for="bloque-selector">Seleccionar Bloque:</label>
+        <select id="bloque-selector" class="bloque-selector">
+          <option value="todos" selected>Todos</option>
+          <option value="A">Bloque A</option>
+          <option value="B">Bloque B</option>
+          <option value="C">Bloque C</option> 
+          <option value="SM">Bloque SM</option>
+          <option value="G">Bloque G</option>
+        </select>
+      </div>
+    </div>
+
+
+
+
+
+    <!-- DISTRIBUCION DE CAMAS BLOQUE A -->
+  
+    <!-- DISTRIBUCION DE CAMAS -->
+    <div class="bloques-container">
+     <!-- Bloque A -->
+     <div class="bloque" id="bloque-a" style="display: none;">
+      <h2>Distribución de Camas - Bloque A</h2>
+      <table id="distribucion-camas-table">
+        <thead>
+          <tr>
+            <th>PISO</th>
+            <th>DEPARTAMENTO</th>
+            <th>ESTACIÓN</th>
+            <th>CAMAS</th>
+            <th>OCUPADAS</th>
+            <th>DISPONIBLES</th>
+            <th>DETALLE</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Filas dinámicas generadas por JavaScript -->
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="3">TOTAL DE CAMAS</td>
+            <td id="footer-total-camas"></td>
+            <td id="footer-total-ocupadas"></td>
+            <td id="footer-total-disponibles"></td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+
+    <!-- Bloque B -->
+    <div class="bloque" id="bloque-b" style="display: none;">
+      <h2>Distribución de Camas - Bloque B</h2>
+      <table id="distribucion-camas-table-b">
+        <thead>
+          <tr>
+            <th>PISO</th>
+            <th>DEPARTAMENTO</th>
+            <th>ESTACIÓN</th>
+            <th>CAMAS</th>
+            <th>OCUPADAS</th>
+            <th>DISPONIBLES</th>
+            <th>DETALLE</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Filas dinámicas generadas por JavaScript -->
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="3">TOTAL DE CAMAS</td>
+            <td id="footer-total-camas-b"></td>
+            <td id="footer-total-ocupadas-b"></td>
+            <td id="footer-total-disponibles-b"></td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+
+   <!-- Bloque C -->
+<div class="bloque" id="bloque-c" style="display: none;">
+  <h2>Distribución de Camas - Bloque C</h2>
+  <table id="distribucion-camas-table-c">
+    <thead>
+      <tr>
+        <th>PISO</th>
+        <th>DEPARTAMENTO</th>
+        <th>ESTACIÓN</th>
+        <th>CAMAS</th>
+        <th>OCUPADAS</th>
+        <th>DISPONIBLES</th>
+        <th>DETALLE</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- Filas dinámicas generadas por JavaScript -->
+    </tbody>
+    <tfoot>
+      <tr>
+        <td colspan="3">TOTAL DE CAMAS</td>
+        <td id="footer-total-camas-c"></td>
+        <td id="footer-total-ocupadas-c"></td>
+        <td id="footer-total-disponibles-c"></td>
+      </tr>
+    </tfoot>
+  </table>
+</div>
+
+    <!-- Ventana Modal para mostrar detalles -->
+    <div id="detalle-disponibles-modal" class="modal">
+      <div class="modal-content">
+        <span class="close-button" id="close-modal">&times;</span>
+        <h3>Detalle de Camas Disponibles</h3>
+        <table id="detalle-disponibles-table">
+          <thead>
+            <tr>
+              <th>NÚMERO DE CAMA</th>
+              <th>SERVICIO</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- Filas dinámicas generadas por JavaScript -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- BLOQUE SM-->
+
+    <div id="bloque-sm" class="bloque" style="display: none;">
+      <h2>Distribución de Camas - Bloque SM</h2>
+      <table id="distribucion-camas-table-sm">
+        <thead>
+          <tr>
+            <th>PISO</th>
+            <th>DEPARTAMENTO</th>
+            <th>ESTACIÓN</th>
+            <th>CAMAS</th>
+            <th>OCUPADAS</th>
+            <th>DISPONIBLES</th>
+            <th>DETALLE</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Las filas dinámicas deben generarse aquí -->
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="3">TOTAL DE CAMAS</td>
+            <td id="footer-total-camas-sm"></td>
+            <td id="footer-total-ocupadas-sm"></td>
+            <td id="footer-total-disponibles-sm"></td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+    <!-- Contenedor del Bloque G -->
+    <div class="bloque" id="bloque-g" style="display: none;">
+      <h2>Distribución de Camas - Bloque G</h2>
+      <table id="distribucion-camas-table-g">
+        <thead>
+          <tr>
+            <th>PISO</th>
+            <th>DEPARTAMENTO</th>
+            <th>ESTACIÓN</th>
+            <th>CAMAS</th>
+            <th>OCUPADAS</th>
+            <th>DISPONIBLES</th>
+            <th>DETALLE</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Filas dinámicas generadas por JavaScript -->
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="3">TOTAL DE CAMAS</td>
+            <td id="footer-total-camas-g"></td>
+            <td id="footer-total-ocupadas-g"></td>
+            <td id="footer-total-disponibles-g"></td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+
+<!-- Bloque Todos -->
+<div class="bloque" id="bloque-todos" style="display: none;">
+  <h2>TOTAL DE CAMAS</h2>
+  <table id="distribucion-camas-table-todos">
+    <thead>
+      <tr>
+        
+        <th>PISO</th>
+        <th>DEPARTAMENTO</th>
+        <th>ESTACIÓN</th>
+        <th>CAMAS</th>
+        <th>OCUPADAS</th>
+        <th>DISPONIBLES</th>
+        <th>DETALLE</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- Filas dinámicas generadas por JavaScript -->
+    </tbody>
+    <tfoot>
+      <tr>
+        <td colspan="3">TOTAL DE CAMAS</td>
+        <td id="footer-total-camas-todos"></td>
+        <td id="footer-total-ocupadas-todos"></td>
+        <td id="footer-total-disponibles-todos"></td>
+      </tr>
+    </tfoot>
+  </table>
+</div>
+
+
+    
+    
+    
+    
+    <!-- FIN DE DISTRIBUCION DE CAMAS  -->
+
+
+
+
+    <!-- Barra de búsqueda general (debajo de los botones de categorías) -->
+    <div id="search-bar-general" class="search-bar" style="display: none">
+      <input
+        type="text"
+        placeholder="Buscar cama..."
+        id="search-general-input"
+      />
+      <button onclick="performSearch('general')">Buscar</button>
+    </div>
+
+    <!-- Contenedor para la tabla de camas DISPONIBLES -->
+    <div
+      id="camas-table-container"
+      class="table-container"
+      style="display: none"
+    >
+      <h2>Detalles de las Camas Disponibles</h2>
+      <table id="camas-table">
+        <thead>
+          <tr>
+            <th>Estación de Enfermería</th>
+            <th>Cama</th>
+            <th>Área</th>
+            <th>Servicio</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+
+    <!-- Contenedor para la tabla de camas OCUPADAS y su barra de búsqueda -->
+    <div
+      id="ocupadas-table-container"
+      class="table-container"
+      style="display: none"
+    >
+      <h2>Detalles de las Camas Ocupadas</h2>
+      <div id="search-bar-ocupadas" class="search-bar" style="display: none">
+        <input
+          type="text"
+          placeholder="Buscar cama ocupada..."
+          id="search-ocupadas-input"
+        />
+        <button onclick="performSearch('ocupadas')">Buscar</button>
+      </div>
+      <table id="ocupadas-table">
+        <thead>
+          <tr>
+            <th>Estación de Enfermería</th>
+            <th>Cama</th>
+            <th>Documento del Paciente</th>
+            <th>Paciente</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+        <!-- Modal Genérico -->
+        <div id="filter-modal" class="modal">
+          <div class="modal-content-g">
+              <span id="close-filter-modal" class="close-button-g">&times;</span>
+              <img id="modal-image" src="" alt="Filtro Imagen" style="width: 100%; height: auto;" />
+              <div id="modal-title"></div>
+              <p id="modal-message"></p>
+          </div>
+      </div>
+      
+
+    <script src="js/script.js"></script>
+    <script>
+      const typingText = document.getElementById("typing-text");
+      typingText.textContent = "DESARROLLADO POR LA UNIDAD DE INTELIGENCIA PRESTACIONAL";
+        // Agregar evento de clic a la imagen
+  const chartImage = document.getElementById("chart-image");
+  chartImage.addEventListener("click", function() {
+    window.location.href = "http://10.0.61.75:3000/usuarios.html";
+  });
+
+
+  // Mostrar notificación al cargar la página
+  window.addEventListener("load", function() {
+    const notification = document.getElementById("notification");
+    notification.classList.add("show");
+
+    // Ocultar notificación después de 5 segundos
+    setTimeout(function() {
+      notification.classList.remove("show");
+    }, 8000);
+  });
+
+      </script>
+
+
+
+  </body>
+</html>

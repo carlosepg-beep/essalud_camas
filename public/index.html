@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <link rel="stylesheet" href="css/styles.css"> <!-- Asegúrate de que la ruta sea correcta -->
+  <style>
+    .tooltip {
+      position: relative;
+      display: inline-block;
+    }
+
+    .tooltip .tooltiptext {
+      visibility: hidden;
+      width: 220px;
+      background-color: #555;
+      color: #fff;
+      text-align: center;
+      border-radius: 6px;
+      padding: 5px;
+      position: absolute;
+      z-index: 1;
+      bottom: 125%; /* Position the tooltip above the text */
+      left: 50%;
+      margin-left: -110px;
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+
+    .tooltip .tooltiptext::after {
+      content: "";
+      position: absolute;
+      top: 100%; /* At the bottom of the tooltip */
+      left: 50%;
+      margin-left: -5px;
+      border-width: 5px;
+      border-style: solid;
+      border-color: #555 transparent transparent transparent;
+    }
+
+    .tooltip:hover .tooltiptext {
+      visibility: visible;
+      opacity: 1;
+    }
+
+    @media (max-width: 600px) {
+      .header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .header .title {
+        font-size: 16px;
+      }
+      .header .search-container {
+        width: 100%;
+        margin-top: 10px;
+      }
+      .header .user-button {
+        width: 35px;
+        height: 35px;
+      }
+      .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+        top: 0;
+        left: 0;
+        border-right: none;
+        border-bottom: 1px solid #ddd;
+      }
+      .sidebar ul {
+        display: flex;
+        flex-wrap: wrap;
+      }
+      .sidebar ul li {
+        width: 50%;
+      }
+      .main-content {
+        margin-left: 0;
+        padding: 10px;
+      }
+      .main-content h1 {
+        font-size: 18px;
+      }
+      .main-content table {
+        font-size: 12px;
+      }
+      .main-content input[type="text"], .main-content input[type="email"], .main-content input[type="password"], .main-content select, .main-content button {
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="video-background">
+    <video autoplay muted loop id="background-video">
+      <source src="video/background.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+  <div class="loading-container" id="loading-container">
+    <img src="img/logo.png" alt="Logo" class="logo">
+    <div class="loading-circle"></div>
+    <div class="loading-text">Conectando al Servicio De La Unidad de Inteligencia Prestacional<span class="blinking-underscore">_</span></div>
+  </div>
+  <div class="header" id="header" style="display: none;">
+    <img src="img/logo.png" alt="Logo" class="header-logo">
+    <span class="header-text">Unidad de Inteligencia Prestacional</span>
+  </div>
+  <div class="container" style="display: none;">
+    <div class="form-container" id="form-container" style="display: none;">
+      <h1>SISTEMA DE CAMAS</h1><h1>INICIAR SESION</h1>
+      <form id="login-form">
+        <input type="email" id="email" placeholder="Email" required>
+        <input type="password" id="password" placeholder="Password" required>
+        <button type="submit">INICIAR SESION</button>
+      </form>
+      <button id="register-button">Solicitud para registro de usuario</button>
+    </div>
+    <div class="dashboard-container" id="dashboard-container" style="display: none;">
+      <h1>Dashboard</h1>
+      <table id="users-table">
+        <thead>
+          <tr>
+            <th>Correo</th>
+            <th>Login Count</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- User rows will be inserted here -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <script src="js/login.js"></script>
+  <script>
+    // Mostrar el formulario de login después de 3 segundos
+    setTimeout(() => {
+      document.getElementById('loading-container').style.display = 'none';
+      document.getElementById('header').style.display = 'flex';
+      document.querySelector('.container').style.display = 'flex';
+      document.getElementById('form-container').style.display = 'block';
+    }, 3000);
+
+    document.getElementById('login-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const email = document.getElementById('email').value;
+      const password = document.getElementById('password').value;
+      console.log(`Submitting login form with email: ${email} and password: ${password}`); // Log de depuración
+      const response = await fetch('http://10.0.61.41:3001/login', { // Cambia localhost a la dirección IP del servidor
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email, password })
+      });
+      const data = await response.json();
+      console.log(`Response from server: ${JSON.stringify(data)}`); // Log de depuración
+      if (response.status === 200) {
+        if (data.acceso === 1) {
+          window.location.href = `admin.html?name=${data.full_name}`;
+        } else if (data.acceso === 2) {
+          window.location.href = `usuarios.html?name=${data.full_name}`;
+        }
+      } else {
+        alert(data.message);
+      }
+    });
+
+    document.getElementById('register-button').addEventListener('click', () => {
+      document.querySelector('.form-container').innerHTML = `
+        <h1>Solicitud de Registro</h1>
+        <form id="register-form">
+          <input type="text" id="full-name" placeholder="Nombre Completo" required>
+          <input type="email" id="reg-email" placeholder="Email" required>
+          <div class="tooltip">
+            <input type="password" id="reg-password" placeholder="Password" required>
+            <span class="tooltiptext">Recuerda que para mayor seguridad debes ingresar un "signo(@)" letra y número</span>
+          </div>
+          <button type="submit">Enviar Solicitud</button>
+        </form>
+      `;
+      document.getElementById('register-form').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const fullName = document.getElementById('full-name').value;
+        const email = document.getElementById('reg-email').value;
+        const password = document.getElementById('reg-password').value;
+        const response = await fetch('http://10.0.61.75:3001/register', { // Cambia localhost a la dirección IP del servidor
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ fullName, email, password })
+        });
+        const data = await response.json();
+        alert(data.message);
+        if (response.status === 201) {
+          window.location.href = 'http://10.0.61.75:3000/index.html';
+        }
+      });
+    });
+  </script>
+</body>
+</html>

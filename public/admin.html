@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="css/admin.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+ 
+    .sidebar ul li a {
+      display: block;
+      padding: 15px;
+      color: black;
+      text-decoration: none;
+      text-align: center;
+      transition: background 0.3s;
+    }
+    .sidebar ul li a:hover {
+      background-color: #f4f4f4;
+    }
+    .sidebar button {
+      margin-top: auto;
+      margin-bottom: 20px;
+      padding: 10px 20px;
+      background-color: white;
+      color: black;
+      border: 1px solid #ddd;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .sidebar button:hover {
+      background-color: #f4f4f4;
+    }
+    .main-content {
+      margin-left: 250px;
+      padding: 20px;
+    }
+    .main-content h1 {
+      margin-top: 0;
+    }
+    .main-content section {
+      display: none;
+    }
+    .main-content section.active {
+      display: block;
+    }
+    .main-content table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+    .main-content table, .main-content th, .main-content td {
+      border: 1px solid #ddd;
+    }
+    .main-content th, .main-content td {
+      padding: 10px;
+      text-align: left;
+    }
+    .main-content th {
+      background-color: #f4f4f4;
+    }
+    .main-content input[type="text"], .main-content input[type="email"], .main-content input[type="password"], .main-content select, .main-content button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      margin-bottom: 10px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+    }
+    .main-content button {
+      background-color: white;
+      color: black;
+      border: 1px solid #ddd;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .main-content button:hover {
+      background-color: #f4f4f4;
+    }
+
+    @media (max-width: 600px) {
+      .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+        top: 0;
+        left: 0;
+        border-right: none;
+        border-bottom: 1px solid #ddd;
+      }
+      .sidebar ul {
+        display: flex;
+        flex-wrap: wrap;
+      }
+      .sidebar ul li {
+        width: 50%;
+      }
+      .main-content {
+        margin-left: 0;
+        padding: 10px;
+      }
+      .main-content h1 {
+        font-size: 18px;
+      }
+      .main-content table {
+        font-size: 12px;
+      }
+      .main-content input[type="text"], .main-content input[type="email"], .main-content input[type="password"], .main-content select, .main-content button {
+        font-size: 14px;
+      }
+    }
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 1;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      overflow: auto;
+      background-color: rgb(0,0,0);
+      background-color: rgba(0,0,0,0.4);
+      padding-top: 60px;
+    }
+    .modal-content {
+      background-color: #fefefe;
+      margin: 5% auto;
+      padding: 20px;
+      border: 1px solid #888;
+      width: 80%;
+    }
+    .close {
+      color: #aaa;
+      float: right;
+      font-size: 28px;
+      font-weight: bold;
+    }
+    .close:hover,
+    .close:focus {
+      color: black;
+      text-decoration: none;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="sidebar">
+    <h2>Panel de Control</h2>
+    <ul>
+      <li><a href="#" id="home-button">Inicio</a></li>
+      <li><a href="#" id="view-users">Usuarios Registrados</a></li>
+      <li><a href="#" id="register-user">Registrar Usuarios</a></li>
+      <li><a href="#" id="delete-user">Eliminar Usuarios</a></li>
+      <li><a href="#" id="view-requests">Solicitudes de Usuario a Registrar</a></li>
+    </ul>
+    <button id="logout-button">Cerrar Sesión</button>
+  </div>
+  <div class="main-content">
+    <h1 id="welcome-message">Bienvenid@, Admin</h1>
+    <section id="home-section" class="active">
+      <h2>Diagrama de Ingresos de Usuarios</h2>
+      <canvas id="loginChart"></canvas>
+      <h2>Diagrama de Frecuencia de Ingresos</h2>
+      <canvas id="frequencyChart"></canvas>
+    </section>
+    <section id="users-section">
+      <input type="text" id="search-users" placeholder="Buscar usuarios por nombre...">
+      <button id="download-excel">Descargar Excel</button> <!-- Add this button -->
+      <table id="users-table">
+        <thead>
+          <tr>
+            <th>Nombre</th>
+            <th>Correo</th>
+            <th>Contraseña</th>
+            <th>N° Veces Incio Sesion</th>
+            <th>Último Inicio de Sesión</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- User rows will be inserted here -->
+        </tbody>
+      </table>
+    </section>
+    <section id="register-section">
+      <h2>Registrar Usuario</h2>
+      <form id="register-form">
+        <input type="text" id="full-name" placeholder="Nombre Completo" required>
+        <input type="email" id="reg-email" placeholder="Correo" required>
+        <input type="password" id="reg-password" placeholder="Contraseña" required>
+        <select id="role" required>
+          <option value="1">Administrador</option>
+          <option value="2">Usuario</option>
+        </select>
+        <button type="submit">Registrar Usuario</button>
+      </form>
+    </section>
+    <section id="delete-section">
+      <h2>Eliminar Usuario</h2>
+      <input type="text" id="search-delete-users" placeholder="Buscar usuarios...">
+      <table id="delete-users-table">
+        <thead>
+          <tr>
+            <th>Correo</th>
+            <th>Nombre Completo</th>
+            <th>Acción</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- User rows will be inserted here -->
+        </tbody>
+      </table>
+    </section>
+    <section id="requests-section">
+      <h2>Solicitudes de Usuario a Registrar</h2>
+      <table id="requests-table">
+        <thead>
+          <tr>
+            <th>Nombre Completo</th>
+            <th>Correo</th>
+            <th>Contraseña</th>
+            <th>Condición</th>
+            <th>Acción</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Request rows will be inserted here -->
+        </tbody>
+      </table>
+    </section>
+  </div>
+  <div id="confirmation-modal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <p id="confirmation-message"></p>
+      <button id="confirm-action-button">Confirmar</button>
+      <button id="cancel-action-button">Cancelar</button>
+    </div>
+  </div>
+  <script src="js/admin.js"></script>
+</body>
+</html>

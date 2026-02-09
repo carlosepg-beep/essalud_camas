@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Camas Disponibles</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Encabezado -->
+    <header class="main-header">
+      <div class="logo-container">
+        <a href="http://10.0.61.75:3000/">
+          <img src="/img/logo.png" alt="Logo" class="header-logo" />
+        </a>
+      </div>
+      <h1 class="header-title">CAMAS DISPONIBLES</h1>
+      <div class="last-update-container">
+        <span>ACTUALIZADO: </span>
+        <span id="last-update"></span>
+      </div>
+    </header>
+
+    <!-- Contenedor de estadísticas -->
+    <div class="stats-container">
+      <div class="stat-box">
+        <div class="stat-title">Total de Camas</div>
+        <div class="stat-number" id="total-camas">0</div>
+      </div>
+
+      <div class="stat-image">
+        <a href="http://10.0.61.75:3000/usuarios.html">
+          <img
+            src="/img/hospital.png"
+            alt="Icono Central"
+            class="central-icon"
+          />
+        </a>
+      </div>
+
+      <div class="stat-box">
+        <div class="stat-title">Camas Disponibles</div>
+        <div class="stat-number" id="total-disponibles">0</div>
+      </div>
+    </div>
+    <!-- Botones para filtros adicionales con imágenes siempre visibles -->
+    <div class="filter-buttons-container">
+      <button class="filter-button" id="filter1">
+        ADULTO
+        <div class="image-container">
+          <img src="/img/adulto.png" alt="GIF de adulto" class="hover-gif" />
+        </div>
+      </button>
+      <button class="filter-button" id="filter2">
+        PEDIATRIA
+        <div class="image-container">
+          <img
+            src="/img/pediatria.png"
+            alt="GIF de pediatría"
+            class="hover-gif"
+          />
+        </div>
+      </button>
+      <!-- Botón para reiniciar filtros -->
+      <div class="clear-filters-container">
+        <button id="clear-filters">
+          <img src="/img/restart.gif" alt="Reiniciar Filtros" />
+          <br />
+          <a>REINICIAR FILTROS</a>
+        </button>
+      </div>
+      <button class="filter-button" id="filter3">
+        OBSTETRICIA
+        <div class="image-container">
+          <img
+            src="/img/pregnant.png"
+            alt="GIF de obstetricia"
+            class="hover-gif"
+          />
+        </div>
+      </button>
+      <button class="filter-button" id="filter4">
+        SALUD MENTAL
+        <div class="image-container">
+          <img
+            src="/img/brain.png"
+            alt="GIF de salud mental"
+            class="hover-gif"
+          />
+        </div>
+      </button>
+    </div>
+
+    <!-- Contenedor para la tabla de camas disponibles -->
+    <div id="disponibles-table-container">
+      <h2>Camas Disponibles</h2>
+      <table id="disponibles-table">
+        <thead>
+          <tr>
+            <th>Piso</th>
+            <th>Estación</th>
+            <th>Número de Cama</th>
+            <th>Área</th>
+            <th>Servicio</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Aquí se generarán dinámicamente las filas -->
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Archivo de JavaScript -->
+    <script src="js/disponibles.js"></script>
+  </body>
+</html>

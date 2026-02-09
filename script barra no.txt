@@ -1,0 +1,275 @@
+// Oculta la pantalla de carga después de 3 segundos al cargar la página
+window.addEventListener("load", () => {
+  setTimeout(() => {
+    const loadingScreen = document.getElementById("loading-screen");
+    loadingScreen.style.display = "none"; // Oculta la pantalla de carga
+  }, 3000); // Espera 3 segundos
+});
+
+document.addEventListener("DOMContentLoaded", function () {
+  // Manejar el botón de camas disponibles
+  document
+    .querySelector(".stat-box:nth-child(3)")
+    .addEventListener("click", function () {
+      toggleTableAndSearch("camas-table-container", "search-bar-disponibles");
+
+      // Asegura que la tabla y barra de ocupadas se oculten al mostrar disponibles
+      document.getElementById("ocupadas-table-container").style.display =
+        "none";
+      document.getElementById("search-bar-ocupadas").style.display = "none";
+    });
+
+  // Manejar el botón de camas ocupadas
+  document
+    .querySelector(".stat-box:nth-child(2)")
+    .addEventListener("click", function () {
+      toggleTableAndSearch("ocupadas-table-container", "search-bar-ocupadas");
+
+      // Asegura que la tabla y barra de disponibles se oculten al mostrar ocupadas
+      document.getElementById("camas-table-container").style.display = "none";
+      document.getElementById("search-bar-disponibles").style.display = "none";
+    });
+
+  // Función para mostrar/ocultar tabla y barra de búsqueda asociada
+  function toggleTableAndSearch(tableId, searchId) {
+    const tableElement = document.getElementById(tableId);
+    const searchElement = document.getElementById(searchId);
+
+    // Verifica si la tabla o la barra de búsqueda están visibles
+    const isVisible =
+      tableElement.style.display === "block" ||
+      tableElement.style.display === "" ||
+      searchElement.style.display === "block" ||
+      searchElement.style.display === "";
+
+    if (isVisible) {
+      // Oculta ambos elementos
+      tableElement.style.display = "none";
+      searchElement.style.display = "none";
+    } else {
+      // Muestra ambos elementos
+      tableElement.style.display = "block";
+      searchElement.style.display = "block";
+    }
+  }
+});
+
+// Variables para almacenar los valores anteriores
+let previousOcupadas = 0;
+let previousDisponibles = 0;
+
+async function fetchData() {
+  try {
+    console.log("Intentando obtener datos de la API...");
+    const response = await fetch("http://10.0.61.75:3000/api/datos-filtrados");
+
+    if (!response.ok) {
+      throw new Error(`Error en la respuesta de la API: ${response.status}`);
+    }
+
+    const data = await response.json();
+    console.log("Datos obtenidos de la API:", data);
+
+    // Actualiza la fecha y hora del último corte
+    const lastUpdate = new Date();
+    const lastUpdateElement = document.getElementById("last-update");
+    const formattedDate = lastUpdate.toLocaleDateString(); // Obtiene solo la fecha
+    const formattedTime = lastUpdate.toLocaleTimeString(); // Obtiene solo la hora
+    lastUpdateElement.innerText = `${formattedDate} | ${formattedTime}`; // Formato: fecha | hora
+
+    // Añade una clase para la animación de color
+    lastUpdateElement.classList.add("highlight");
+
+    // Remueve la clase después de 5 segundos
+    setTimeout(() => {
+      lastUpdateElement.classList.remove("highlight");
+    }, 6000);
+
+    // Contadores
+    let totalOcupadas = 0;
+    let totalCamas = data.length; // Total de camas es el número de elementos en los datos
+
+    // Recorre los datos y cuenta solo las camas ocupadas
+    data.forEach((row) => {
+      if (row.estadoCama === "OCUPADA") {
+        totalOcupadas++;
+      }
+    });
+
+    // Calcula las camas disponibles
+    let totalDisponibles = totalCamas - totalOcupadas;
+
+    // Actualiza los números en la interfaz
+    document.getElementById("total-ocupadas").innerText = totalOcupadas;
+    document.getElementById("total-camas").innerText = totalCamas;
+    document.getElementById("total-disponibles").innerText = totalDisponibles;
+
+    // Seleccionar los elementos de los íconos
+    const ocupadasIcon = document.getElementById("ocupadas-icon");
+    const disponiblesIcon = document.getElementById("disponibles-icon");
+
+    // Lógica de comparación y sincronización
+    if (totalOcupadas > previousOcupadas) {
+      // Si las camas ocupadas aumentaron
+      ocupadasIcon.className = "fas fa-arrow-up";
+      ocupadasIcon.style.color = "green";
+      disponiblesIcon.className = "fas fa-arrow-down"; // Las camas disponibles disminuyeron
+      disponiblesIcon.style.color = "red";
+    } else if (totalOcupadas < previousOcupadas) {
+      // Si las camas ocupadas disminuyeron
+      ocupadasIcon.className = "fas fa-arrow-down";
+      ocupadasIcon.style.color = "red";
+      disponiblesIcon.className = "fas fa-arrow-up"; // Las camas disponibles aumentaron
+      disponiblesIcon.style.color = "green";
+    } else {
+      // Si no hubo cambios, oculta las flechas
+      ocupadasIcon.className = "";
+      ocupadasIcon.style.color = "black";
+      disponiblesIcon.className = "";
+      disponiblesIcon.style.color = "black";
+    }
+
+    // Actualiza los valores anteriores
+    previousOcupadas = totalOcupadas;
+    previousDisponibles = totalDisponibles;
+
+    console.log("Contadores actualizados: ", {
+      totalOcupadas,
+      totalCamas,
+      totalDisponibles,
+    });
+  } catch (error) {
+    console.error("Error al obtener los datos:", error);
+  }
+}
+
+// Mostrar/Ocultar la tabla de camas disponibles
+document
+  .querySelector(".stat-box:nth-child(3)")
+  .addEventListener("click", function () {
+    const camasTableContainer = document.getElementById(
+      "camas-table-container"
+    );
+    const camasTableBody = document
+      .getElementById("camas-table")
+      .querySelector("tbody");
+
+    // Alternar la visibilidad de la tabla
+    if (camasTableContainer.style.display === "block") {
+      camasTableContainer.style.display = "none";
+      return;
+    }
+
+    // Oculta cualquier otra tabla si está abierta
+    document.getElementById("ocupadas-table-container").style.display = "none";
+
+    // Limpia cualquier dato previo en la tabla
+    camasTableBody.innerHTML = "";
+
+    // Filtrar solo las camas disponibles
+    fetch("http://10.0.61.75:3000/api/datos-filtrados")
+      .then((response) => response.json())
+      .then((data) => {
+        const camasDisponibles = data.filter(
+          (cama) => cama.estadoCama === "DISPONIBLE"
+        );
+
+        // Añadir cada cama disponible a la tabla
+        camasDisponibles.forEach((cama) => {
+          const row = document.createElement("tr");
+
+          const estacionEnfermeriaCell = document.createElement("td");
+          estacionEnfermeriaCell.textContent = cama.estacionEnfermeria;
+          row.appendChild(estacionEnfermeriaCell);
+
+          const camaCell = document.createElement("td");
+          camaCell.textContent = cama.cama;
+          row.appendChild(camaCell);
+
+          const areaCell = document.createElement("td");
+          areaCell.textContent = cama.area;
+          row.appendChild(areaCell);
+
+          const servicioCell = document.createElement("td");
+          servicioCell.textContent = cama.servicio;
+          row.appendChild(servicioCell);
+
+          camasTableBody.appendChild(row);
+        });
+
+        // Mostrar el contenedor de la tabla
+        camasTableContainer.style.display = "block";
+      })
+      .catch((error) => {
+        console.error(
+          "Error al obtener los datos de camas disponibles:",
+          error
+        );
+      });
+  });
+
+// Mostrar/Ocultar la tabla de camas ocupadas
+document
+  .querySelector(".stat-box:nth-child(2)")
+  .addEventListener("click", function () {
+    const ocupadasTableContainer = document.getElementById(
+      "ocupadas-table-container"
+    );
+    const ocupadasTableBody = document
+      .getElementById("ocupadas-table")
+      .querySelector("tbody");
+
+    // Alternar la visibilidad de la tabla
+    if (ocupadasTableContainer.style.display === "block") {
+      ocupadasTableContainer.style.display = "none";
+      return;
+    }
+
+    // Oculta cualquier otra tabla si está abierta
+    document.getElementById("camas-table-container").style.display = "none";
+
+    // Limpia cualquier dato previo en la tabla
+    ocupadasTableBody.innerHTML = "";
+
+    // Filtrar solo las camas ocupadas
+    fetch("http://10.0.61.75:3000/api/datos-filtrados")
+      .then((response) => response.json())
+      .then((data) => {
+        const camasOcupadas = data.filter(
+          (cama) => cama.estadoCama === "OCUPADA"
+        );
+
+        // Añadir cada cama ocupada a la tabla
+        camasOcupadas.forEach((cama) => {
+          const row = document.createElement("tr");
+
+          const estacionEnfermeriaCell = document.createElement("td");
+          estacionEnfermeriaCell.textContent = cama.estacionEnfermeria;
+          row.appendChild(estacionEnfermeriaCell);
+
+          const camaCell = document.createElement("td");
+          camaCell.textContent = cama.cama;
+          row.appendChild(camaCell);
+
+          const docPacienteCell = document.createElement("td");
+          docPacienteCell.textContent = cama.docPaciente;
+          row.appendChild(docPacienteCell);
+
+          const pacienteCell = document.createElement("td");
+          pacienteCell.textContent = cama.paciente;
+          row.appendChild(pacienteCell);
+
+          ocupadasTableBody.appendChild(row);
+        });
+
+        // Mostrar el contenedor de la tabla
+        ocupadasTableContainer.style.display = "block";
+      })
+      .catch((error) => {
+        console.error("Error al obtener los datos de camas ocupadas:", error);
+      });
+  });
+
+// Llama a fetchData cada minuto para actualizar los datos
+fetchData();
+setInterval(fetchData, 60000); // Llama a fetchData cada 60 segundos

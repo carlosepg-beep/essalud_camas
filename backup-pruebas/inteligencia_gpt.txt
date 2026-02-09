@@ -1,0 +1,20 @@
+
+Resumen de Conversación - Proyecto Sistema Camas
+
+1. **Estructura del Proyecto y Archivos**:
+   - Hemos configurado la estructura del proyecto con las carpetas necesarias (`src`, `data`, `txt`).
+   - Archivos importantes: `scheduleTask.js`, `processData.js`, `automation.js`, `server.js`, y `data.json` (resultado filtrado).
+
+2. **Paquetes Instalados**:
+   - `puppeteer-extra`, `puppeteer-extra-plugin-stealth`, `node-schedule`, `express`.
+
+3. **Flujo del Proyecto**:
+   - `scheduleTask.js`: Programa tareas para cada minuto y administra la descarga, el filtrado y la limpieza de archivos.
+   - `processData.js`: Filtra `data.txt` con los criterios dados y guarda los resultados en `data.json`.
+   - `server.js`: Crea un servidor Express y expone una API en `/api/datos-filtrados` que sirve `data.json`.
+
+4. **Pruebas Realizadas**:
+   - Hemos probado el filtrado y la generación de `data.json`.
+   - API accesible en `http://localhost:3000/api/datos-filtrados`.
+
+Este archivo permite reanudar la conversación con estos temas. Indica que ya se ha realizado la estructura del proyecto, la instalación de paquetes y la configuración de la API.

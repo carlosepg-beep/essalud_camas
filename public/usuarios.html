@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Disponibilidad de Camas</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels"></script>
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+  </head>
+  <body>
+    <!-- Pantalla de carga -->
+    <div class="loading-screen" id="loading-screen">
+      <div class="loading-content">
+        <img src="/img/cama.gif" alt="Logo" class="loading-image" />
+        <div class="loading-circle"></div>
+        <div class="loading-message">
+          <br/>
+          SISTEMA DE CAMAS <br/>
+          <div class="sub">UNIDAD DE INTELIGENCIA PRESTACIONAL</div>
+        </div>
+      </div>
+    </div>
+    <!-- Contenido principal del sitio web -->
+    <header class="main-header">
+      <div class="logo-container">
+        <img src="/img/logo.png" alt="Logo" class="header-logo" />
+      </div>
+      <h1 class="header-title">DISPONIBILIDAD DE CAMAS</h1>
+      <div class="last-update-container">
+        <span>ACTUALIZADO: </span>
+        <span id="last-update"></span>
+      </div>
+    </header>
+    <div class="footer-info">
+      <span id="typing-text"
+        >DESARROLLADO POR LA UNIDAD DE INTELIGENCIA PRESTACIONAL</span
+      ><span class="blinking-underscore">_</span>
+    </div>
+    <div class="logout-container">
+      <div class="welcome-message">
+        Bienvenido, <span id="username">Usuario</span>
+      </div>
+      <div id="logout-button" style="background-color: transparent;">
+        <a href="index.html"> <img src="/img/salir.png" alt="Cerrar Sesión" class="logout-icon" /></a>
+      </div>
+    </div>
+
+    <div class="stats-container">
+      <div class="stat-box" id="total-camas-box">
+        <div class="stat-title">Total de Camas</div>
+        <div class="stat-number" id="total-camas">0</div>
+      </div>
+
+      <div class="stat-box" id="camas-ocupadas">
+        <div class="stat-title">Camas Ocupadas</div>
+        <div class="stat-number">
+          <span id="total-ocupadas">0</span>
+          <i id="ocupadas-icon"></i>
+        </div>
+      </div>
+
+      <div class="stat-box" id="camas-disponibles">
+        <div class="stat-title">Camas Disponibles</div>
+        <div class="stat-number">
+          <span id="total-disponibles">0</span>
+          <i id="disponibles-icon"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contenedor para los gráficos -->
+    <div class="charts-container">
+      <!-- Gráfico de pastel y gráfico de barras -->
+      <div class="chart-row">
+        <div
+          class="chart-container-pastel availability-chart"
+          style="width: 40%"
+        >
+          <h3 class="chart-title">Camas Disponibles por Gerencia</h3>
+          <canvas id="availabilityChart"></canvas>
+        </div>
+
+        <div class="chart-container frequency-chart" style="width: 40%">
+          <h3 class="chart-title">Frecuencia de Camas por Departamento</h3>
+          <canvas id="frequencyBarChart"></canvas>
+        </div>
+      </div>
+
+      <div class="chart-row">
+        <div class="chart-container" style="width: 60%; height: 880px">
+          <h3 class="chart-title">
+            Camas Ocupadas y Disponibles por DEPARTAMENTO
+          </h3>
+          <canvas id="barChart"></canvas>
+        </div>
+
+        <div class="real-time-data-container" style="width: 40%">
+          <h3 class="real-time-title">Últimas Camas Desocupadas</h3>
+          <div class="real-time-animation">
+            <span>Recopilando datos en tiempo real</span
+            ><span class="blinking-underscore">_</span>
+          </div>
+          <div id="ultimas-camas-habilitadas" class="ultimas-camas-habilitadas">
+            <!-- Las últimas camas habilitadas y ocupadas se mostrarán aquí -->
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Notificación -->
+    <div class="notification" id="notification">
+      Seleccione el cuadro de su interés para mostrar la información solicitada
+    </div>
+
+    <!-- Archivo de JavaScript -->
+    <script src="js/script-index.js"></script>
+    <script>
+      const text = "DESARROLLADO POR LA UNIDAD DE INTELIGENCIA PRESTACIONAL";
+      const typingText = document.getElementById("typing-text");
+      let i = 0;
+
+      function type() {
+        if (i < text.length) {
+          typingText.textContent += text.charAt(i);
+          i++;
+          setTimeout(type, 100); // Ajusta la velocidad de escritura
+        } else {
+          setTimeout(() => {
+            typingText.textContent = ""; // Limpia el contenido
+            i = 0; // Reinicia el índice
+            type(); // Inicia de nuevo
+          }, 5000); // Espera 1 segundo antes de reiniciar
+        }
+      }
+
+      // Inicia el efecto de escritura
+      type();
+
+      // Redirección al hacer clic en el cuadro de "Total de Camas"
+      document
+        .getElementById("total-camas-box")
+        .addEventListener("click", function () {
+          window.location.href = "home.html";
+        });
+
+      // Mostrar notificación al cargar la página
+      window.addEventListener("load", function () {
+        const notification = document.getElementById("notification");
+        notification.classList.add("show");
+
+        // Ocultar notificación después de 5 segundos
+        setTimeout(function () {
+          notification.classList.remove("show");
+        }, 8000);
+      });
+
+      // Función para cerrar sesión y redirigir a index.html
+      document.getElementById("logout-button").addEventListener("click", function () {
+        // Aquí puedes añadir cualquier lógica adicional para cerrar sesión
+        window.location.href = "index.html";
+      });
+
+      // Obtener el nombre del usuario desde la URL
+      const urlParams = new URLSearchParams(window.location.search);
+      const username = urlParams.get('name');
+      if (username) {
+        document.getElementById("username").textContent = username;
+      }
+
+      // Obtener el nombre del usuario desde la API
+      fetch('http://10.0.61.75:3001/api/user-info', {
+        credentials: 'include' // Incluir cookies en la solicitud
+      })
+        .then(response => {
+          if (!response.ok) {
+            throw new Error('Usuario no autenticado');
+          }
+          return response.json();
+        })
+        .then(data => {
+          document.getElementById("username").textContent = data.nombre;
+        })
+        .catch(error => console.error('Error al obtener el nombre del usuario:', error));
+    </script>
+  </body>
+</html>

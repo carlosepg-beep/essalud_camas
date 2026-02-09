@@ -1,0 +1,5 @@
+paquetes a utilizar para vscode 
+npm install fs
+npm install puppeteer-extra puppeteer-extra-plugin-stealth node-schedule
+npm install node-fetch
+

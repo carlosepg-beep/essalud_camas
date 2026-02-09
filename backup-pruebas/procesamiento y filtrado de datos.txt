@@ -1,0 +1,59 @@
+const fs = require("fs").promises;
+const path = require("path");
+
+const downloadPath = "C:\\Users\\REBA20\\Desktop\\SISTEMAS\\SISTEMA_CAMAS\\txt";
+const outputPath = path.join(downloadPath, "data.json");
+
+// Función para procesar el archivo .txt
+async function processDownloadedFile() {
+  try {
+    // Encuentra el archivo .txt más reciente en la carpeta de descargas
+    const files = await fs.readdir(downloadPath);
+    const txtFile = files.find((file) => file.endsWith(".txt"));
+
+    if (!txtFile) {
+      throw new Error(
+        "No se encontró ningún archivo .txt en la carpeta de descargas."
+      );
+    }
+
+    const filePath = path.join(downloadPath, txtFile);
+    console.log(`Procesando archivo: ${txtFile}`);
+
+    // Lee el archivo de texto
+    const fileData = await fs.readFile(filePath, "utf-8");
+    const lines = fileData.split("\n");
+
+    // Filtrar y transformar los datos
+    const filteredData = lines
+      .map((line) => {
+        const columns = line.split("|");
+        return {
+          area: columns[1], // Columna AREA
+          servicio: columns[3], // Columna SERVICIO
+          estacionEnfermeria: columns[4], // Columna ESTACION_ENFERMERIA
+          cama: columns[6], // Columna CAMA
+          estadoCama: columns[7], // Columna ESTADO_CAMA
+          tipocama: columns[8], // Columna TIPOCAMA
+          docPaciente: columns[9], // Columna DOCPACIENTE
+          paciente: columns[10], // Columna PACIENTE
+        };
+      })
+      // Filtro por "AREA = HOSPITALIZACION" y "TIPOCAMA = CAMA o INCUBADORA"
+      .filter(
+        (row) =>
+          row.area === "HOSPITALIZACION" &&
+          (row.tipocama === "CAMA" || row.tipocama === "INCUBADORA")
+      );
+
+    // Guarda los datos filtrados en JSON
+    await fs.writeFile(outputPath, JSON.stringify(filteredData, null, 2));
+    console.log("Datos filtrados y guardados en data.json");
+
+    return filteredData;
+  } catch (error) {
+    console.error("Error al procesar el archivo descargado:", error);
+  }
+}
+
+module.exports = processDownloadedFile;

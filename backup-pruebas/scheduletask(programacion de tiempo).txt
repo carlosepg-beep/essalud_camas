@@ -1,0 +1,46 @@
+const fetchData = require("./automation");
+const fs = require("fs").promises;
+const path = require("path");
+
+const downloadPath = "C:\\Users\\REBA20\\Desktop\\SISTEMAS\\SISTEMA_CAMAS\\txt";
+
+// Función para eliminar archivos antiguos en la carpeta de descargas
+async function clearOldFiles() {
+  try {
+    const files = await fs.readdir(downloadPath);
+    const txtFiles = files.filter((file) => file.endsWith(".xls"));
+
+    for (const file of txtFiles) {
+      const filePath = path.join(downloadPath, file);
+      await fs.unlink(filePath);
+      console.log(`Archivo antiguo eliminado: ${file}`);
+    }
+  } catch (error) {
+    console.error("Error al eliminar archivos antiguos:", error);
+  }
+}
+
+// Función para actualizar los datos cada 90 segundos
+const updateData = async () => {
+  try {
+    await clearOldFiles(); // Elimina archivos antiguos antes de iniciar nueva descarga
+    await fetchData(); // Ejecuta la descarga de datos
+    console.log("Proceso de actualización de datos completado.");
+  } catch (error) {
+    console.error("Error en la actualización de datos:", error);
+  }
+};
+
+// Inicia la tarea programada para ejecutarse cada 90 segundos
+const start = () => {
+  console.log(
+    "Iniciando tarea programada para actualizar datos cada 90 segundos."
+  );
+  setInterval(async () => {
+    console.log("Ejecutando tarea programada...");
+    await updateData();
+  }, 90 * 1000); // 90 segundos en milisegundos
+};
+
+// Iniciar el proceso
+start();

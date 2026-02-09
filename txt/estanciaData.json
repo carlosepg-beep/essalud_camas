@@ -1,0 +1,7467 @@
+[
+  {
+    "num_actmedico": "NUM_ACTMEDICO",
+    "estanciaServicio": "DIASSERV",
+    "estanciaHosp": "CANTDIASHOSP"
+  },
+  {
+    "num_actmedico": "19549822",
+    "estanciaServicio": "1",
+    "estanciaHosp": "29"
+  },
+  {
+    "num_actmedico": "18913403",
+    "estanciaServicio": "61",
+    "estanciaHosp": "127"
+  },
+  {
+    "num_actmedico": "19696299",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19678099",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19656251",
+    "estanciaServicio": "8",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19695677",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19696306",
+    "estanciaServicio": "1",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19694714",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19716976",
+    "estanciaServicio": "2",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19696689",
+    "estanciaServicio": "5",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19727505",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19742145",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19725985",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19557743",
+    "estanciaServicio": "9",
+    "estanciaHosp": "26"
+  },
+  {
+    "num_actmedico": "19616455",
+    "estanciaServicio": "4",
+    "estanciaHosp": "19"
+  },
+  {
+    "num_actmedico": "19645958",
+    "estanciaServicio": "9",
+    "estanciaHosp": "14"
+  },
+  {
+    "num_actmedico": "19647507",
+    "estanciaServicio": "13",
+    "estanciaHosp": "13"
+  },
+  {
+    "num_actmedico": "19527596",
+    "estanciaServicio": "4",
+    "estanciaHosp": "32"
+  },
+  {
+    "num_actmedico": "19399628",
+    "estanciaServicio": "46",
+    "estanciaHosp": "55"
+  },
+  {
+    "num_actmedico": "19215020",
+    "estanciaServicio": "82",
+    "estanciaHosp": "82"
+  },
+  {
+    "num_actmedico": "19733844",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19668361",
+    "estanciaServicio": "10",
+    "estanciaHosp": "10"
+  },
+  {
+    "num_actmedico": "19686787",
+    "estanciaServicio": "2",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19717041",
+    "estanciaServicio": "4",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19367293",
+    "estanciaServicio": "28",
+    "estanciaHosp": "59"
+  },
+  {
+    "num_actmedico": "19228344",
+    "estanciaServicio": "5",
+    "estanciaHosp": "79"
+  },
+  {
+    "num_actmedico": "19741570",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19664186",
+    "estanciaServicio": "5",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19717883",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19726640",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19711886",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19703961",
+    "estanciaServicio": "1",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19532915",
+    "estanciaServicio": "22",
+    "estanciaHosp": "31"
+  },
+  {
+    "num_actmedico": "19620040",
+    "estanciaServicio": "17",
+    "estanciaHosp": "17"
+  },
+  {
+    "num_actmedico": "19629143",
+    "estanciaServicio": "2",
+    "estanciaHosp": "16"
+  },
+  {
+    "num_actmedico": "19653316",
+    "estanciaServicio": "5",
+    "estanciaHosp": "13"
+  },
+  {
+    "num_actmedico": "19668059",
+    "estanciaServicio": "9",
+    "estanciaHosp": "11"
+  },
+  {
+    "num_actmedico": "19668119",
+    "estanciaServicio": "3",
+    "estanciaHosp": "11"
+  },
+  {
+    "num_actmedico": "19733580",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19734151",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19664290",
+    "estanciaServicio": "11",
+    "estanciaHosp": "11"
+  },
+  {
+    "num_actmedico": "19678349",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19726141",
+    "estanciaServicio": "1",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19704417",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19716989",
+    "estanciaServicio": "4",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19726139",
+    "estanciaServicio": "1",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19619770",
+    "estanciaServicio": "13",
+    "estanciaHosp": "18"
+  },
+  {
+    "num_actmedico": "19645018",
+    "estanciaServicio": "14",
+    "estanciaHosp": "14"
+  },
+  {
+    "num_actmedico": "19637443",
+    "estanciaServicio": "2",
+    "estanciaHosp": "15"
+  },
+  {
+    "num_actmedico": "19477171",
+    "estanciaServicio": "42",
+    "estanciaHosp": "42"
+  },
+  {
+    "num_actmedico": "19485762",
+    "estanciaServicio": "2",
+    "estanciaHosp": "40"
+  },
+  {
+    "num_actmedico": "19493439",
+    "estanciaServicio": "40",
+    "estanciaHosp": "40"
+  },
+  {
+    "num_actmedico": "19704366",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19716953",
+    "estanciaServicio": "4",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19716955",
+    "estanciaServicio": "4",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19716956",
+    "estanciaServicio": "4",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19734426",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19667934",
+    "estanciaServicio": "8",
+    "estanciaHosp": "11"
+  },
+  {
+    "num_actmedico": "19733642",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19645881",
+    "estanciaServicio": "12",
+    "estanciaHosp": "14"
+  },
+  {
+    "num_actmedico": "19637708",
+    "estanciaServicio": "14",
+    "estanciaHosp": "15"
+  },
+  {
+    "num_actmedico": "19642099",
+    "estanciaServicio": "14",
+    "estanciaHosp": "14"
+  },
+  {
+    "num_actmedico": "19564665",
+    "estanciaServicio": "26",
+    "estanciaHosp": "26"
+  },
+  {
+    "num_actmedico": "19541409",
+    "estanciaServicio": "29",
+    "estanciaHosp": "29"
+  },
+  {
+    "num_actmedico": "19579683",
+    "estanciaServicio": "16",
+    "estanciaHosp": "23"
+  },
+  {
+    "num_actmedico": "19446242",
+    "estanciaServicio": "47",
+    "estanciaHosp": "47"
+  },
+  {
+    "num_actmedico": "19497321",
+    "estanciaServicio": "9",
+    "estanciaHosp": "38"
+  },
+  {
+    "num_actmedico": "19668131",
+    "estanciaServicio": "8",
+    "estanciaHosp": "11"
+  },
+  {
+    "num_actmedico": "19733979",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19687100",
+    "estanciaServicio": "2",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19712144",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19704489",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19733358",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19723834",
+    "estanciaServicio": "1",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19733901",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19679072",
+    "estanciaServicio": "2",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19619792",
+    "estanciaServicio": "15",
+    "estanciaHosp": "18"
+  },
+  {
+    "num_actmedico": "19541115",
+    "estanciaServicio": "30",
+    "estanciaHosp": "30"
+  },
+  {
+    "num_actmedico": "19606584",
+    "estanciaServicio": "20",
+    "estanciaHosp": "20"
+  },
+  {
+    "num_actmedico": "19445843",
+    "estanciaServicio": "14",
+    "estanciaHosp": "46"
+  },
+  {
+    "num_actmedico": "19527433",
+    "estanciaServicio": "14",
+    "estanciaHosp": "33"
+  },
+  {
+    "num_actmedico": "19531325",
+    "estanciaServicio": "32",
+    "estanciaHosp": "32"
+  },
+  {
+    "num_actmedico": "19668669",
+    "estanciaServicio": "10",
+    "estanciaHosp": "10"
+  },
+  {
+    "num_actmedico": "18998592",
+    "estanciaServicio": "19",
+    "estanciaHosp": "114"
+  },
+  {
+    "num_actmedico": "19733163",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19712829",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19664330",
+    "estanciaServicio": "11",
+    "estanciaHosp": "11"
+  },
+  {
+    "num_actmedico": "19717893",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19668897",
+    "estanciaServicio": "10",
+    "estanciaHosp": "10"
+  },
+  {
+    "num_actmedico": "19704653",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19717310",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19734030",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19726642",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19664333",
+    "estanciaServicio": "11",
+    "estanciaHosp": "11"
+  },
+  {
+    "num_actmedico": "19717889",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19712828",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19598445",
+    "estanciaServicio": "21",
+    "estanciaHosp": "21"
+  },
+  {
+    "num_actmedico": "19598451",
+    "estanciaServicio": "21",
+    "estanciaHosp": "21"
+  },
+  {
+    "num_actmedico": "19638290",
+    "estanciaServicio": "15",
+    "estanciaHosp": "15"
+  },
+  {
+    "num_actmedico": "19620039",
+    "estanciaServicio": "14",
+    "estanciaHosp": "17"
+  },
+  {
+    "num_actmedico": "19629142",
+    "estanciaServicio": "16",
+    "estanciaHosp": "16"
+  },
+  {
+    "num_actmedico": "19678986",
+    "estanciaServicio": "8",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19668300",
+    "estanciaServicio": "10",
+    "estanciaHosp": "10"
+  },
+  {
+    "num_actmedico": "19717047",
+    "estanciaServicio": "4",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19713474",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19712765",
+    "estanciaServicio": "4",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19654205",
+    "estanciaServicio": "1",
+    "estanciaHosp": "13"
+  },
+  {
+    "num_actmedico": "19654470",
+    "estanciaServicio": "4",
+    "estanciaHosp": "13"
+  },
+  {
+    "num_actmedico": "19549796",
+    "estanciaServicio": "9",
+    "estanciaHosp": "29"
+  },
+  {
+    "num_actmedico": "19580453",
+    "estanciaServicio": "18",
+    "estanciaHosp": "23"
+  },
+  {
+    "num_actmedico": "19449329",
+    "estanciaServicio": "7",
+    "estanciaHosp": "46"
+  },
+  {
+    "num_actmedico": "19717040",
+    "estanciaServicio": "4",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19645508",
+    "estanciaServicio": "1",
+    "estanciaHosp": "14"
+  },
+  {
+    "num_actmedico": "19668392",
+    "estanciaServicio": "10",
+    "estanciaHosp": "10"
+  },
+  {
+    "num_actmedico": "19718363",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19717571",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19733057",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19687224",
+    "estanciaServicio": "8",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19669663",
+    "estanciaServicio": "10",
+    "estanciaHosp": "10"
+  },
+  {
+    "num_actmedico": "19732826",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19687223",
+    "estanciaServicio": "8",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19542561",
+    "estanciaServicio": "5",
+    "estanciaHosp": "30"
+  },
+  {
+    "num_actmedico": "19581690",
+    "estanciaServicio": "7",
+    "estanciaHosp": "23"
+  },
+  {
+    "num_actmedico": "19569324",
+    "estanciaServicio": "6",
+    "estanciaHosp": "25"
+  },
+  {
+    "num_actmedico": "19527680",
+    "estanciaServicio": "1",
+    "estanciaHosp": "32"
+  },
+  {
+    "num_actmedico": "19443908",
+    "estanciaServicio": "6",
+    "estanciaHosp": "47"
+  },
+  {
+    "num_actmedico": "19377041",
+    "estanciaServicio": "40",
+    "estanciaHosp": "58"
+  },
+  {
+    "num_actmedico": "19287874",
+    "estanciaServicio": "70",
+    "estanciaHosp": "70"
+  },
+  {
+    "num_actmedico": "19395127",
+    "estanciaServicio": "23",
+    "estanciaHosp": "56"
+  },
+  {
+    "num_actmedico": "19675874",
+    "estanciaServicio": "1",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19735006",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19696678",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19717621",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19717131",
+    "estanciaServicio": "4",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19696364",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19726608",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19597787",
+    "estanciaServicio": "21",
+    "estanciaHosp": "21"
+  },
+  {
+    "num_actmedico": "19589875",
+    "estanciaServicio": "22",
+    "estanciaHosp": "22"
+  },
+  {
+    "num_actmedico": "19619944",
+    "estanciaServicio": "14",
+    "estanciaHosp": "18"
+  },
+  {
+    "num_actmedico": "19629888",
+    "estanciaServicio": "15",
+    "estanciaHosp": "15"
+  },
+  {
+    "num_actmedico": "19615925",
+    "estanciaServicio": "19",
+    "estanciaHosp": "19"
+  },
+  {
+    "num_actmedico": "19507753",
+    "estanciaServicio": "14",
+    "estanciaHosp": "36"
+  },
+  {
+    "num_actmedico": "19497654",
+    "estanciaServicio": "13",
+    "estanciaHosp": "38"
+  },
+  {
+    "num_actmedico": "19712773",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19713086",
+    "estanciaServicio": "4",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19718827",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19704113",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19676339",
+    "estanciaServicio": "6",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19704256",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19734378",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19687559",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19551462",
+    "estanciaServicio": "28",
+    "estanciaHosp": "28"
+  },
+  {
+    "num_actmedico": "19646051",
+    "estanciaServicio": "7",
+    "estanciaHosp": "14"
+  },
+  {
+    "num_actmedico": "19485703",
+    "estanciaServicio": "40",
+    "estanciaHosp": "40"
+  },
+  {
+    "num_actmedico": "19417984",
+    "estanciaServicio": "49",
+    "estanciaHosp": "51"
+  },
+  {
+    "num_actmedico": "17662699",
+    "estanciaServicio": "316",
+    "estanciaHosp": "321"
+  },
+  {
+    "num_actmedico": "19719142",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19742043",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19717043",
+    "estanciaServicio": "4",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19712697",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19656365",
+    "estanciaServicio": "13",
+    "estanciaHosp": "13"
+  },
+  {
+    "num_actmedico": "19733728",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19733830",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19677181",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19717042",
+    "estanciaServicio": "4",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19712113",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19686610",
+    "estanciaServicio": "8",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19697772",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19677196",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19719155",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19733724",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19677210",
+    "estanciaServicio": "4",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19565936",
+    "estanciaServicio": "19",
+    "estanciaHosp": "26"
+  },
+  {
+    "num_actmedico": "19627969",
+    "estanciaServicio": "12",
+    "estanciaHosp": "16"
+  },
+  {
+    "num_actmedico": "19615690",
+    "estanciaServicio": "19",
+    "estanciaHosp": "19"
+  },
+  {
+    "num_actmedico": "19631374",
+    "estanciaServicio": "3",
+    "estanciaHosp": "16"
+  },
+  {
+    "num_actmedico": "19654542",
+    "estanciaServicio": "13",
+    "estanciaHosp": "13"
+  },
+  {
+    "num_actmedico": "19579606",
+    "estanciaServicio": "1",
+    "estanciaHosp": "23"
+  },
+  {
+    "num_actmedico": "19569581",
+    "estanciaServicio": "19",
+    "estanciaHosp": "24"
+  },
+  {
+    "num_actmedico": "19569691",
+    "estanciaServicio": "14",
+    "estanciaHosp": "24"
+  },
+  {
+    "num_actmedico": "19718908",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19668705",
+    "estanciaServicio": "10",
+    "estanciaHosp": "10"
+  },
+  {
+    "num_actmedico": "19687003",
+    "estanciaServicio": "8",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19668048",
+    "estanciaServicio": "6",
+    "estanciaHosp": "11"
+  },
+  {
+    "num_actmedico": "19724568",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19663678",
+    "estanciaServicio": "6",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19727699",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19607212",
+    "estanciaServicio": "2",
+    "estanciaHosp": "19"
+  },
+  {
+    "num_actmedico": "19638235",
+    "estanciaServicio": "14",
+    "estanciaHosp": "14"
+  },
+  {
+    "num_actmedico": "19655027",
+    "estanciaServicio": "6",
+    "estanciaHosp": "13"
+  },
+  {
+    "num_actmedico": "19629179",
+    "estanciaServicio": "15",
+    "estanciaHosp": "15"
+  },
+  {
+    "num_actmedico": "19526508",
+    "estanciaServicio": "12",
+    "estanciaHosp": "33"
+  },
+  {
+    "num_actmedico": "19528377",
+    "estanciaServicio": "12",
+    "estanciaHosp": "33"
+  },
+  {
+    "num_actmedico": "19628079",
+    "estanciaServicio": "12",
+    "estanciaHosp": "16"
+  },
+  {
+    "num_actmedico": "19654513",
+    "estanciaServicio": "5",
+    "estanciaHosp": "13"
+  },
+  {
+    "num_actmedico": "19556371",
+    "estanciaServicio": "7",
+    "estanciaHosp": "27"
+  },
+  {
+    "num_actmedico": "19268732",
+    "estanciaServicio": "14",
+    "estanciaHosp": "74"
+  },
+  {
+    "num_actmedico": "19727128",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19531641",
+    "estanciaServicio": "30",
+    "estanciaHosp": "31"
+  },
+  {
+    "num_actmedico": "19645895",
+    "estanciaServicio": "14",
+    "estanciaHosp": "14"
+  },
+  {
+    "num_actmedico": "19637992",
+    "estanciaServicio": "13",
+    "estanciaHosp": "15"
+  },
+  {
+    "num_actmedico": "19653464",
+    "estanciaServicio": "1",
+    "estanciaHosp": "13"
+  },
+  {
+    "num_actmedico": "19664570",
+    "estanciaServicio": "1",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19619763",
+    "estanciaServicio": "18",
+    "estanciaHosp": "18"
+  },
+  {
+    "num_actmedico": "19470033",
+    "estanciaServicio": "43",
+    "estanciaHosp": "43"
+  },
+  {
+    "num_actmedico": "17282823",
+    "estanciaServicio": "198",
+    "estanciaHosp": "377"
+  },
+  {
+    "num_actmedico": "19645896",
+    "estanciaServicio": "1",
+    "estanciaHosp": "14"
+  },
+  {
+    "num_actmedico": "19477931",
+    "estanciaServicio": "21",
+    "estanciaHosp": "42"
+  },
+  {
+    "num_actmedico": "19519013",
+    "estanciaServicio": "18",
+    "estanciaHosp": "34"
+  },
+  {
+    "num_actmedico": "19700384",
+    "estanciaServicio": "1",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19663776",
+    "estanciaServicio": "12",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19734422",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19696301",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19645197",
+    "estanciaServicio": "11",
+    "estanciaHosp": "14"
+  },
+  {
+    "num_actmedico": "19696717",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19742701",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19717759",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19668895",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19664332",
+    "estanciaServicio": "2",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "18962125",
+    "estanciaServicio": "58",
+    "estanciaHosp": "120"
+  },
+  {
+    "num_actmedico": "19403282",
+    "estanciaServicio": "40",
+    "estanciaHosp": "55"
+  },
+  {
+    "num_actmedico": "19678348",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19620013",
+    "estanciaServicio": "9",
+    "estanciaHosp": "17"
+  },
+  {
+    "num_actmedico": "19506453",
+    "estanciaServicio": "15",
+    "estanciaHosp": "36"
+  },
+  {
+    "num_actmedico": "19386714",
+    "estanciaServicio": "57",
+    "estanciaHosp": "57"
+  },
+  {
+    "num_actmedico": "19723659",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19733845",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19687514",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19589579",
+    "estanciaServicio": "22",
+    "estanciaHosp": "22"
+  },
+  {
+    "num_actmedico": "19718814",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19667996",
+    "estanciaServicio": "6",
+    "estanciaHosp": "11"
+  },
+  {
+    "num_actmedico": "19705712",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19735357",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19741825",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19655480",
+    "estanciaServicio": "5",
+    "estanciaHosp": "13"
+  },
+  {
+    "num_actmedico": "19712863",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19713483",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19667997",
+    "estanciaServicio": "11",
+    "estanciaHosp": "11"
+  },
+  {
+    "num_actmedico": "19685748",
+    "estanciaServicio": "1",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19735037",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19678963",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19678978",
+    "estanciaServicio": "7",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19735762",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19696504",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19668763",
+    "estanciaServicio": "10",
+    "estanciaHosp": "10"
+  },
+  {
+    "num_actmedico": "19734161",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19718218",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19712862",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19556356",
+    "estanciaServicio": "27",
+    "estanciaHosp": "27"
+  },
+  {
+    "num_actmedico": "19629174",
+    "estanciaServicio": "7",
+    "estanciaHosp": "15"
+  },
+  {
+    "num_actmedico": "19569369",
+    "estanciaServicio": "25",
+    "estanciaHosp": "25"
+  },
+  {
+    "num_actmedico": "19513855",
+    "estanciaServicio": "36",
+    "estanciaHosp": "36"
+  },
+  {
+    "num_actmedico": "19518904",
+    "estanciaServicio": "21",
+    "estanciaHosp": "35"
+  },
+  {
+    "num_actmedico": "19676266",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19712825",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19664276",
+    "estanciaServicio": "9",
+    "estanciaHosp": "11"
+  },
+  {
+    "num_actmedico": "19696190",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19697590",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19655050",
+    "estanciaServicio": "1",
+    "estanciaHosp": "13"
+  },
+  {
+    "num_actmedico": "19646118",
+    "estanciaServicio": "10",
+    "estanciaHosp": "14"
+  },
+  {
+    "num_actmedico": "19713663",
+    "estanciaServicio": "4",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19663277",
+    "estanciaServicio": "12",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19717834",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19706184",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19716952",
+    "estanciaServicio": "4",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19735086",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19616243",
+    "estanciaServicio": "11",
+    "estanciaHosp": "19"
+  },
+  {
+    "num_actmedico": "19607050",
+    "estanciaServicio": "20",
+    "estanciaHosp": "20"
+  },
+  {
+    "num_actmedico": "19718712",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19717278",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19734261",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19695600",
+    "estanciaServicio": "5",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19724909",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19742709",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19718718",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19656196",
+    "estanciaServicio": "7",
+    "estanciaHosp": "13"
+  },
+  {
+    "num_actmedico": "19477375",
+    "estanciaServicio": "42",
+    "estanciaHosp": "42"
+  },
+  {
+    "num_actmedico": "19716947",
+    "estanciaServicio": "4",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19735113",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19717279",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19742012",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19688069",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19735092",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19724899",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19696462",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19718347",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19703679",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19688076",
+    "estanciaServicio": "8",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19637972",
+    "estanciaServicio": "11",
+    "estanciaHosp": "15"
+  },
+  {
+    "num_actmedico": "19334602",
+    "estanciaServicio": "16",
+    "estanciaHosp": "64"
+  },
+  {
+    "num_actmedico": "7791581",
+    "estanciaServicio": "1199",
+    "estanciaHosp": "2193"
+  },
+  {
+    "num_actmedico": "19742602",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19668181",
+    "estanciaServicio": "9",
+    "estanciaHosp": "11"
+  },
+  {
+    "num_actmedico": "19734262",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19663272",
+    "estanciaServicio": "6",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19703643",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19712516",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19742654",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19742655",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19727305",
+    "estanciaServicio": "1",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19712858",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19727208",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19678007",
+    "estanciaServicio": "2",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19606883",
+    "estanciaServicio": "6",
+    "estanciaHosp": "20"
+  },
+  {
+    "num_actmedico": "19676595",
+    "estanciaServicio": "7",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19685206",
+    "estanciaServicio": "8",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19717251",
+    "estanciaServicio": "1",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19734788",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19711176",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19540187",
+    "estanciaServicio": "30",
+    "estanciaHosp": "30"
+  },
+  {
+    "num_actmedico": "19616652",
+    "estanciaServicio": "6",
+    "estanciaHosp": "19"
+  },
+  {
+    "num_actmedico": "19717239",
+    "estanciaServicio": "2",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19734807",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19697000",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19697028",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19694622",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19696986",
+    "estanciaServicio": "5",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19741105",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19727132",
+    "estanciaServicio": "1",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19734078",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19723397",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19711181",
+    "estanciaServicio": "3",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19705139",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19705040",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19734801",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19727097",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19629572",
+    "estanciaServicio": "16",
+    "estanciaHosp": "16"
+  },
+  {
+    "num_actmedico": "19638573",
+    "estanciaServicio": "15",
+    "estanciaHosp": "15"
+  },
+  {
+    "num_actmedico": "19704404",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19638522",
+    "estanciaServicio": "7",
+    "estanciaHosp": "15"
+  },
+  {
+    "num_actmedico": "19704964",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19599346",
+    "estanciaServicio": "21",
+    "estanciaHosp": "21"
+  },
+  {
+    "num_actmedico": "19527339",
+    "estanciaServicio": "30",
+    "estanciaHosp": "33"
+  },
+  {
+    "num_actmedico": "19695517",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19556380",
+    "estanciaServicio": "27",
+    "estanciaHosp": "27"
+  },
+  {
+    "num_actmedico": "19506703",
+    "estanciaServicio": "6",
+    "estanciaHosp": "36"
+  },
+  {
+    "num_actmedico": "19688047",
+    "estanciaServicio": "8",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19717284",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19741610",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19698072",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19713212",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19734861",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19713229",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19727197",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19620754",
+    "estanciaServicio": "17",
+    "estanciaHosp": "17"
+  },
+  {
+    "num_actmedico": "19620082",
+    "estanciaServicio": "17",
+    "estanciaHosp": "17"
+  },
+  {
+    "num_actmedico": "19647140",
+    "estanciaServicio": "14",
+    "estanciaHosp": "14"
+  },
+  {
+    "num_actmedico": "19695520",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19727209",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19697164",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19669837",
+    "estanciaServicio": "10",
+    "estanciaHosp": "10"
+  },
+  {
+    "num_actmedico": "19698356",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19668358",
+    "estanciaServicio": "10",
+    "estanciaHosp": "10"
+  },
+  {
+    "num_actmedico": "19599339",
+    "estanciaServicio": "17",
+    "estanciaHosp": "21"
+  },
+  {
+    "num_actmedico": "19599410",
+    "estanciaServicio": "21",
+    "estanciaHosp": "21"
+  },
+  {
+    "num_actmedico": "19713233",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19668354",
+    "estanciaServicio": "10",
+    "estanciaHosp": "10"
+  },
+  {
+    "num_actmedico": "19733105",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19741831",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19664411",
+    "estanciaServicio": "12",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19688016",
+    "estanciaServicio": "8",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19668301",
+    "estanciaServicio": "5",
+    "estanciaHosp": "10"
+  },
+  {
+    "num_actmedico": "19727189",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19727212",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19679335",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19727193",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19741606",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19599415",
+    "estanciaServicio": "1",
+    "estanciaHosp": "21"
+  },
+  {
+    "num_actmedico": "19727206",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19710810",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19717204",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19664129",
+    "estanciaServicio": "9",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19556538",
+    "estanciaServicio": "13",
+    "estanciaHosp": "27"
+  },
+  {
+    "num_actmedico": "19675865",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19740841",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19717208",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19741724",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19717207",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19711548",
+    "estanciaServicio": "3",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19712959",
+    "estanciaServicio": "3",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19740852",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19638245",
+    "estanciaServicio": "1",
+    "estanciaHosp": "14"
+  },
+  {
+    "num_actmedico": "19740843",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19742262",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19662061",
+    "estanciaServicio": "12",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19717205",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19723490",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19723889",
+    "estanciaServicio": "1",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19740820",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19740813",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19717201",
+    "estanciaServicio": "2",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19704320",
+    "estanciaServicio": "5",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19710806",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19702633",
+    "estanciaServicio": "2",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19527567",
+    "estanciaServicio": "1",
+    "estanciaHosp": "33"
+  },
+  {
+    "num_actmedico": "19716374",
+    "estanciaServicio": "4",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19732153",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19732476",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19724129",
+    "estanciaServicio": "1",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19741486",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19732474",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19627787",
+    "estanciaServicio": "16",
+    "estanciaHosp": "16"
+  },
+  {
+    "num_actmedico": "19687028",
+    "estanciaServicio": "8",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19724149",
+    "estanciaServicio": "1",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19676101",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19702640",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19724323",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19518935",
+    "estanciaServicio": "2",
+    "estanciaHosp": "35"
+  },
+  {
+    "num_actmedico": "19711036",
+    "estanciaServicio": "4",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19676384",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19531515",
+    "estanciaServicio": "25",
+    "estanciaHosp": "31"
+  },
+  {
+    "num_actmedico": "19619295",
+    "estanciaServicio": "18",
+    "estanciaHosp": "18"
+  },
+  {
+    "num_actmedico": "19740728",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19732158",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19724687",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19712896",
+    "estanciaServicio": "4",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19741216",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19724698",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19732156",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19740725",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19724684",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19678057",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19569874",
+    "estanciaServicio": "14",
+    "estanciaHosp": "24"
+  },
+  {
+    "num_actmedico": "19506681",
+    "estanciaServicio": "8",
+    "estanciaHosp": "37"
+  },
+  {
+    "num_actmedico": "19485620",
+    "estanciaServicio": "39",
+    "estanciaHosp": "41"
+  },
+  {
+    "num_actmedico": "19724126",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19724146",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19711740",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19711747",
+    "estanciaServicio": "2",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19716383",
+    "estanciaServicio": "1",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19741482",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19724116",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19724141",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19712935",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19713954",
+    "estanciaServicio": "1",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19716377",
+    "estanciaServicio": "4",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19711551",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19605468",
+    "estanciaServicio": "19",
+    "estanciaHosp": "20"
+  },
+  {
+    "num_actmedico": "19607227",
+    "estanciaServicio": "1",
+    "estanciaHosp": "20"
+  },
+  {
+    "num_actmedico": "19732472",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "17900544",
+    "estanciaServicio": "209",
+    "estanciaHosp": "285"
+  },
+  {
+    "num_actmedico": "19672906",
+    "estanciaServicio": "5",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19620078",
+    "estanciaServicio": "17",
+    "estanciaHosp": "17"
+  },
+  {
+    "num_actmedico": "19642873",
+    "estanciaServicio": "14",
+    "estanciaHosp": "14"
+  },
+  {
+    "num_actmedico": "19633206",
+    "estanciaServicio": "2",
+    "estanciaHosp": "15"
+  },
+  {
+    "num_actmedico": "19717248",
+    "estanciaServicio": "2",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19734529",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19632663",
+    "estanciaServicio": "2",
+    "estanciaHosp": "15"
+  },
+  {
+    "num_actmedico": "19541562",
+    "estanciaServicio": "26",
+    "estanciaHosp": "29"
+  },
+  {
+    "num_actmedico": "19713639",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19674752",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19717257",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19705024",
+    "estanciaServicio": "1",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19710302",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19616649",
+    "estanciaServicio": "19",
+    "estanciaHosp": "19"
+  },
+  {
+    "num_actmedico": "19599061",
+    "estanciaServicio": "20",
+    "estanciaHosp": "20"
+  },
+  {
+    "num_actmedico": "19268702",
+    "estanciaServicio": "6",
+    "estanciaHosp": "74"
+  },
+  {
+    "num_actmedico": "19738575",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19738139",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19704783",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19565422",
+    "estanciaServicio": "2",
+    "estanciaHosp": "26"
+  },
+  {
+    "num_actmedico": "19570592",
+    "estanciaServicio": "1",
+    "estanciaHosp": "24"
+  },
+  {
+    "num_actmedico": "19639195",
+    "estanciaServicio": "1",
+    "estanciaHosp": "15"
+  },
+  {
+    "num_actmedico": "19629342",
+    "estanciaServicio": "15",
+    "estanciaHosp": "15"
+  },
+  {
+    "num_actmedico": "19556915",
+    "estanciaServicio": "27",
+    "estanciaHosp": "27"
+  },
+  {
+    "num_actmedico": "19717246",
+    "estanciaServicio": "2",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19666149",
+    "estanciaServicio": "7",
+    "estanciaHosp": "11"
+  },
+  {
+    "num_actmedico": "19667127",
+    "estanciaServicio": "11",
+    "estanciaHosp": "11"
+  },
+  {
+    "num_actmedico": "19717329",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19664564",
+    "estanciaServicio": "12",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19678281",
+    "estanciaServicio": "1",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19713204",
+    "estanciaServicio": "2",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19678602",
+    "estanciaServicio": "1",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19692187",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19633567",
+    "estanciaServicio": "4",
+    "estanciaHosp": "15"
+  },
+  {
+    "num_actmedico": "19619094",
+    "estanciaServicio": "18",
+    "estanciaHosp": "18"
+  },
+  {
+    "num_actmedico": "19690902",
+    "estanciaServicio": "1",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19692438",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19717258",
+    "estanciaServicio": "1",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19599047",
+    "estanciaServicio": "20",
+    "estanciaHosp": "20"
+  },
+  {
+    "num_actmedico": "19633194",
+    "estanciaServicio": "1",
+    "estanciaHosp": "15"
+  },
+  {
+    "num_actmedico": "19692414",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19672897",
+    "estanciaServicio": "4",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19735002",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19735027",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19737307",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19731625",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19664277",
+    "estanciaServicio": "8",
+    "estanciaHosp": "11"
+  },
+  {
+    "num_actmedico": "19704664",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19684849",
+    "estanciaServicio": "8",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19694214",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19676645",
+    "estanciaServicio": "5",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19615446",
+    "estanciaServicio": "13",
+    "estanciaHosp": "19"
+  },
+  {
+    "num_actmedico": "19362233",
+    "estanciaServicio": "5",
+    "estanciaHosp": "61"
+  },
+  {
+    "num_actmedico": "19731628",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19723716",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19605530",
+    "estanciaServicio": "20",
+    "estanciaHosp": "20"
+  },
+  {
+    "num_actmedico": "19604617",
+    "estanciaServicio": "20",
+    "estanciaHosp": "20"
+  },
+  {
+    "num_actmedico": "19662148",
+    "estanciaServicio": "7",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19506456",
+    "estanciaServicio": "36",
+    "estanciaHosp": "36"
+  },
+  {
+    "num_actmedico": "19444741",
+    "estanciaServicio": "47",
+    "estanciaHosp": "47"
+  },
+  {
+    "num_actmedico": "19427982",
+    "estanciaServicio": "29",
+    "estanciaHosp": "48"
+  },
+  {
+    "num_actmedico": "19411844",
+    "estanciaServicio": "32",
+    "estanciaHosp": "54"
+  },
+  {
+    "num_actmedico": "19386917",
+    "estanciaServicio": "26",
+    "estanciaHosp": "57"
+  },
+  {
+    "num_actmedico": "19426221",
+    "estanciaServicio": "39",
+    "estanciaHosp": "49"
+  },
+  {
+    "num_actmedico": "19510085",
+    "estanciaServicio": "15",
+    "estanciaHosp": "36"
+  },
+  {
+    "num_actmedico": "19437938",
+    "estanciaServicio": "9",
+    "estanciaHosp": "48"
+  },
+  {
+    "num_actmedico": "15811594",
+    "estanciaServicio": "579",
+    "estanciaHosp": "609"
+  },
+  {
+    "num_actmedico": "19334519",
+    "estanciaServicio": "9",
+    "estanciaHosp": "64"
+  },
+  {
+    "num_actmedico": "19063700",
+    "estanciaServicio": "30",
+    "estanciaHosp": "104"
+  },
+  {
+    "num_actmedico": "19332488",
+    "estanciaServicio": "64",
+    "estanciaHosp": "64"
+  },
+  {
+    "num_actmedico": "19039258",
+    "estanciaServicio": "7",
+    "estanciaHosp": "106"
+  },
+  {
+    "num_actmedico": "19712954",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19704511",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19678346",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19717340",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19687531",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19734275",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19218062",
+    "estanciaServicio": "81",
+    "estanciaHosp": "81"
+  },
+  {
+    "num_actmedico": "19664049",
+    "estanciaServicio": "12",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19717007",
+    "estanciaServicio": "4",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19704525",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19633724",
+    "estanciaServicio": "15",
+    "estanciaHosp": "15"
+  },
+  {
+    "num_actmedico": "19410457",
+    "estanciaServicio": "11",
+    "estanciaHosp": "54"
+  },
+  {
+    "num_actmedico": "19316035",
+    "estanciaServicio": "34",
+    "estanciaHosp": "67"
+  },
+  {
+    "num_actmedico": "19039648",
+    "estanciaServicio": "34",
+    "estanciaHosp": "107"
+  },
+  {
+    "num_actmedico": "18906009",
+    "estanciaServicio": "85",
+    "estanciaHosp": "128"
+  },
+  {
+    "num_actmedico": "18897477",
+    "estanciaServicio": "127",
+    "estanciaHosp": "131"
+  },
+  {
+    "num_actmedico": "19237349",
+    "estanciaServicio": "2",
+    "estanciaHosp": "78"
+  },
+  {
+    "num_actmedico": "19412693",
+    "estanciaServicio": "20",
+    "estanciaHosp": "53"
+  },
+  {
+    "num_actmedico": "19727628",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19655153",
+    "estanciaServicio": "2",
+    "estanciaHosp": "13"
+  },
+  {
+    "num_actmedico": "19607052",
+    "estanciaServicio": "13",
+    "estanciaHosp": "20"
+  },
+  {
+    "num_actmedico": "17115130",
+    "estanciaServicio": "11",
+    "estanciaHosp": "405"
+  },
+  {
+    "num_actmedico": "12514212",
+    "estanciaServicio": "628",
+    "estanciaHosp": "1154"
+  },
+  {
+    "num_actmedico": "18336300",
+    "estanciaServicio": "11",
+    "estanciaHosp": "219"
+  },
+  {
+    "num_actmedico": "19100953",
+    "estanciaServicio": "98",
+    "estanciaHosp": "98"
+  },
+  {
+    "num_actmedico": "18777251",
+    "estanciaServicio": "34",
+    "estanciaHosp": "149"
+  },
+  {
+    "num_actmedico": "18054043",
+    "estanciaServicio": "29",
+    "estanciaHosp": "261"
+  },
+  {
+    "num_actmedico": "16894321",
+    "estanciaServicio": "439",
+    "estanciaHosp": "439"
+  },
+  {
+    "num_actmedico": "19616277",
+    "estanciaServicio": "18",
+    "estanciaHosp": "18"
+  },
+  {
+    "num_actmedico": "19472897",
+    "estanciaServicio": "1",
+    "estanciaHosp": "42"
+  },
+  {
+    "num_actmedico": "19293682",
+    "estanciaServicio": "14",
+    "estanciaHosp": "70"
+  },
+  {
+    "num_actmedico": "19316578",
+    "estanciaServicio": "66",
+    "estanciaHosp": "66"
+  },
+  {
+    "num_actmedico": "18686179",
+    "estanciaServicio": "1",
+    "estanciaHosp": "163"
+  },
+  {
+    "num_actmedico": "19556359",
+    "estanciaServicio": "19",
+    "estanciaHosp": "27"
+  },
+  {
+    "num_actmedico": "19550101",
+    "estanciaServicio": "29",
+    "estanciaHosp": "29"
+  },
+  {
+    "num_actmedico": "19569642",
+    "estanciaServicio": "18",
+    "estanciaHosp": "24"
+  },
+  {
+    "num_actmedico": "19635921",
+    "estanciaServicio": "3",
+    "estanciaHosp": "15"
+  },
+  {
+    "num_actmedico": "19638037",
+    "estanciaServicio": "1",
+    "estanciaHosp": "15"
+  },
+  {
+    "num_actmedico": "19629135",
+    "estanciaServicio": "7",
+    "estanciaHosp": "15"
+  },
+  {
+    "num_actmedico": "19565532",
+    "estanciaServicio": "3",
+    "estanciaHosp": "26"
+  },
+  {
+    "num_actmedico": "19496756",
+    "estanciaServicio": "26",
+    "estanciaHosp": "39"
+  },
+  {
+    "num_actmedico": "19704652",
+    "estanciaServicio": "2",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19361523",
+    "estanciaServicio": "61",
+    "estanciaHosp": "61"
+  },
+  {
+    "num_actmedico": "19395430",
+    "estanciaServicio": "55",
+    "estanciaHosp": "55"
+  },
+  {
+    "num_actmedico": "19715602",
+    "estanciaServicio": "4",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19726527",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19616018",
+    "estanciaServicio": "7",
+    "estanciaHosp": "19"
+  },
+  {
+    "num_actmedico": "19638257",
+    "estanciaServicio": "14",
+    "estanciaHosp": "14"
+  },
+  {
+    "num_actmedico": "19237488",
+    "estanciaServicio": "24",
+    "estanciaHosp": "78"
+  },
+  {
+    "num_actmedico": "19556661",
+    "estanciaServicio": "3",
+    "estanciaHosp": "27"
+  },
+  {
+    "num_actmedico": "19654748",
+    "estanciaServicio": "13",
+    "estanciaHosp": "13"
+  },
+  {
+    "num_actmedico": "19477940",
+    "estanciaServicio": "12",
+    "estanciaHosp": "41"
+  },
+  {
+    "num_actmedico": "18610206",
+    "estanciaServicio": "43",
+    "estanciaHosp": "175"
+  },
+  {
+    "num_actmedico": "18268609",
+    "estanciaServicio": "67",
+    "estanciaHosp": "230"
+  },
+  {
+    "num_actmedico": "17530027",
+    "estanciaServicio": "67",
+    "estanciaHosp": "340"
+  },
+  {
+    "num_actmedico": "17439726",
+    "estanciaServicio": "34",
+    "estanciaHosp": "352"
+  },
+  {
+    "num_actmedico": "16074182",
+    "estanciaServicio": "523",
+    "estanciaHosp": "569"
+  },
+  {
+    "num_actmedico": "19740644",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19663985",
+    "estanciaServicio": "12",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19712261",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19732751",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19696677",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19696117",
+    "estanciaServicio": "3",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19725633",
+    "estanciaServicio": "1",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19704587",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19664125",
+    "estanciaServicio": "12",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19726536",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19598635",
+    "estanciaServicio": "21",
+    "estanciaHosp": "21"
+  },
+  {
+    "num_actmedico": "19579439",
+    "estanciaServicio": "1",
+    "estanciaHosp": "23"
+  },
+  {
+    "num_actmedico": "19627373",
+    "estanciaServicio": "14",
+    "estanciaHosp": "16"
+  },
+  {
+    "num_actmedico": "19742421",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19710682",
+    "estanciaServicio": "1",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19704493",
+    "estanciaServicio": "4",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19696435",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19696578",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19025510",
+    "estanciaServicio": "12",
+    "estanciaHosp": "109"
+  },
+  {
+    "num_actmedico": "19649578",
+    "estanciaServicio": "13",
+    "estanciaHosp": "13"
+  },
+  {
+    "num_actmedico": "19606884",
+    "estanciaServicio": "19",
+    "estanciaHosp": "20"
+  },
+  {
+    "num_actmedico": "19418650",
+    "estanciaServicio": "49",
+    "estanciaHosp": "50"
+  },
+  {
+    "num_actmedico": "19668329",
+    "estanciaServicio": "10",
+    "estanciaHosp": "10"
+  },
+  {
+    "num_actmedico": "19664258",
+    "estanciaServicio": "7",
+    "estanciaHosp": "11"
+  },
+  {
+    "num_actmedico": "19663071",
+    "estanciaServicio": "12",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19556566",
+    "estanciaServicio": "27",
+    "estanciaHosp": "27"
+  },
+  {
+    "num_actmedico": "19696653",
+    "estanciaServicio": "1",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19742581",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19686652",
+    "estanciaServicio": "8",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19686638",
+    "estanciaServicio": "7",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19742155",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19589979",
+    "estanciaServicio": "1",
+    "estanciaHosp": "22"
+  },
+  {
+    "num_actmedico": "19596966",
+    "estanciaServicio": "21",
+    "estanciaHosp": "21"
+  },
+  {
+    "num_actmedico": "19696012",
+    "estanciaServicio": "5",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19742584",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19645270",
+    "estanciaServicio": "6",
+    "estanciaHosp": "14"
+  },
+  {
+    "num_actmedico": "19725865",
+    "estanciaServicio": "1",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19646117",
+    "estanciaServicio": "8",
+    "estanciaHosp": "14"
+  },
+  {
+    "num_actmedico": "19569866",
+    "estanciaServicio": "20",
+    "estanciaHosp": "24"
+  },
+  {
+    "num_actmedico": "19506316",
+    "estanciaServicio": "24",
+    "estanciaHosp": "37"
+  },
+  {
+    "num_actmedico": "19733891",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19734071",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19716786",
+    "estanciaServicio": "2",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19734074",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19725295",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19734411",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19713076",
+    "estanciaServicio": "2",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19615949",
+    "estanciaServicio": "16",
+    "estanciaHosp": "19"
+  },
+  {
+    "num_actmedico": "19616207",
+    "estanciaServicio": "8",
+    "estanciaHosp": "19"
+  },
+  {
+    "num_actmedico": "19654073",
+    "estanciaServicio": "13",
+    "estanciaHosp": "13"
+  },
+  {
+    "num_actmedico": "19636074",
+    "estanciaServicio": "5",
+    "estanciaHosp": "15"
+  },
+  {
+    "num_actmedico": "19696127",
+    "estanciaServicio": "1",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19664012",
+    "estanciaServicio": "12",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19664007",
+    "estanciaServicio": "1",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19734451",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19514440",
+    "estanciaServicio": "36",
+    "estanciaHosp": "36"
+  },
+  {
+    "num_actmedico": "19695703",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19725951",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19684829",
+    "estanciaServicio": "8",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19723734",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19741284",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19664350",
+    "estanciaServicio": "12",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19636531",
+    "estanciaServicio": "15",
+    "estanciaHosp": "15"
+  },
+  {
+    "num_actmedico": "19694211",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19619714",
+    "estanciaServicio": "9",
+    "estanciaHosp": "18"
+  },
+  {
+    "num_actmedico": "19653037",
+    "estanciaServicio": "2",
+    "estanciaHosp": "13"
+  },
+  {
+    "num_actmedico": "19694925",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19741322",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19723707",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19664351",
+    "estanciaServicio": "9",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19590219",
+    "estanciaServicio": "22",
+    "estanciaHosp": "22"
+  },
+  {
+    "num_actmedico": "19616050",
+    "estanciaServicio": "6",
+    "estanciaHosp": "19"
+  },
+  {
+    "num_actmedico": "19485535",
+    "estanciaServicio": "41",
+    "estanciaHosp": "41"
+  },
+  {
+    "num_actmedico": "19712833",
+    "estanciaServicio": "1",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19741523",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19734453",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19734456",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19723723",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19740788",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19702532",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19732460",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19687582",
+    "estanciaServicio": "8",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19734455",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19663164",
+    "estanciaServicio": "11",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19668373",
+    "estanciaServicio": "1",
+    "estanciaHosp": "10"
+  },
+  {
+    "num_actmedico": "19727262",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "18978132",
+    "estanciaServicio": "29",
+    "estanciaHosp": "118"
+  },
+  {
+    "num_actmedico": "19717238",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19716950",
+    "estanciaServicio": "1",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19724780",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19677744",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19711417",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19655361",
+    "estanciaServicio": "11",
+    "estanciaHosp": "13"
+  },
+  {
+    "num_actmedico": "19724790",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19742315",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19716943",
+    "estanciaServicio": "1",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19724022",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19664652",
+    "estanciaServicio": "12",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19696052",
+    "estanciaServicio": "6",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19676058",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19703854",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19733790",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19716631",
+    "estanciaServicio": "4",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19686505",
+    "estanciaServicio": "8",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19662764",
+    "estanciaServicio": "12",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19703737",
+    "estanciaServicio": "1",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19733737",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19569307",
+    "estanciaServicio": "2",
+    "estanciaHosp": "25"
+  },
+  {
+    "num_actmedico": "19742551",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19733035",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19716771",
+    "estanciaServicio": "4",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19726034",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19556218",
+    "estanciaServicio": "20",
+    "estanciaHosp": "28"
+  },
+  {
+    "num_actmedico": "19726489",
+    "estanciaServicio": "1",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19668186",
+    "estanciaServicio": "9",
+    "estanciaHosp": "11"
+  },
+  {
+    "num_actmedico": "19109747",
+    "estanciaServicio": "24",
+    "estanciaHosp": "96"
+  },
+  {
+    "num_actmedico": "19703742",
+    "estanciaServicio": "2",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19716334",
+    "estanciaServicio": "4",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19716940",
+    "estanciaServicio": "4",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19712475",
+    "estanciaServicio": "2",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19717231",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19532030",
+    "estanciaServicio": "26",
+    "estanciaHosp": "31"
+  },
+  {
+    "num_actmedico": "19619621",
+    "estanciaServicio": "11",
+    "estanciaHosp": "18"
+  },
+  {
+    "num_actmedico": "19615838",
+    "estanciaServicio": "18",
+    "estanciaHosp": "19"
+  },
+  {
+    "num_actmedico": "19636633",
+    "estanciaServicio": "5",
+    "estanciaHosp": "15"
+  },
+  {
+    "num_actmedico": "19569884",
+    "estanciaServicio": "6",
+    "estanciaHosp": "24"
+  },
+  {
+    "num_actmedico": "19646175",
+    "estanciaServicio": "1",
+    "estanciaHosp": "14"
+  },
+  {
+    "num_actmedico": "19717544",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19696049",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19667406",
+    "estanciaServicio": "7",
+    "estanciaHosp": "11"
+  },
+  {
+    "num_actmedico": "19712559",
+    "estanciaServicio": "1",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19645262",
+    "estanciaServicio": "7",
+    "estanciaHosp": "14"
+  },
+  {
+    "num_actmedico": "19628701",
+    "estanciaServicio": "16",
+    "estanciaHosp": "16"
+  },
+  {
+    "num_actmedico": "19720424",
+    "estanciaServicio": "1",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19734044",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19698401",
+    "estanciaServicio": "5",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19687898",
+    "estanciaServicio": "4",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19733968",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19685771",
+    "estanciaServicio": "2",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19527454",
+    "estanciaServicio": "20",
+    "estanciaHosp": "33"
+  },
+  {
+    "num_actmedico": "19712435",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19468492",
+    "estanciaServicio": "13",
+    "estanciaHosp": "43"
+  },
+  {
+    "num_actmedico": "19615398",
+    "estanciaServicio": "19",
+    "estanciaHosp": "19"
+  },
+  {
+    "num_actmedico": "19580469",
+    "estanciaServicio": "5",
+    "estanciaHosp": "23"
+  },
+  {
+    "num_actmedico": "19637514",
+    "estanciaServicio": "15",
+    "estanciaHosp": "15"
+  },
+  {
+    "num_actmedico": "19713526",
+    "estanciaServicio": "4",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19696549",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19620353",
+    "estanciaServicio": "17",
+    "estanciaHosp": "17"
+  },
+  {
+    "num_actmedico": "19606228",
+    "estanciaServicio": "20",
+    "estanciaHosp": "20"
+  },
+  {
+    "num_actmedico": "19626831",
+    "estanciaServicio": "6",
+    "estanciaHosp": "16"
+  },
+  {
+    "num_actmedico": "19596640",
+    "estanciaServicio": "2",
+    "estanciaHosp": "21"
+  },
+  {
+    "num_actmedico": "19579457",
+    "estanciaServicio": "12",
+    "estanciaHosp": "23"
+  },
+  {
+    "num_actmedico": "19325202",
+    "estanciaServicio": "1",
+    "estanciaHosp": "65"
+  },
+  {
+    "num_actmedico": "19387191",
+    "estanciaServicio": "5",
+    "estanciaHosp": "56"
+  },
+  {
+    "num_actmedico": "19663228",
+    "estanciaServicio": "12",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19741394",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19725840",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19677508",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19663240",
+    "estanciaServicio": "8",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19711513",
+    "estanciaServicio": "1",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19492838",
+    "estanciaServicio": "28",
+    "estanciaHosp": "40"
+  },
+  {
+    "num_actmedico": "19733240",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19444324",
+    "estanciaServicio": "47",
+    "estanciaHosp": "47"
+  },
+  {
+    "num_actmedico": "19418682",
+    "estanciaServicio": "50",
+    "estanciaHosp": "50"
+  },
+  {
+    "num_actmedico": "19497311",
+    "estanciaServicio": "11",
+    "estanciaHosp": "38"
+  },
+  {
+    "num_actmedico": "19562170",
+    "estanciaServicio": "18",
+    "estanciaHosp": "26"
+  },
+  {
+    "num_actmedico": "19537380",
+    "estanciaServicio": "30",
+    "estanciaHosp": "30"
+  },
+  {
+    "num_actmedico": "19531996",
+    "estanciaServicio": "31",
+    "estanciaHosp": "31"
+  },
+  {
+    "num_actmedico": "19654831",
+    "estanciaServicio": "4",
+    "estanciaHosp": "13"
+  },
+  {
+    "num_actmedico": "19643757",
+    "estanciaServicio": "14",
+    "estanciaHosp": "14"
+  },
+  {
+    "num_actmedico": "19636005",
+    "estanciaServicio": "15",
+    "estanciaHosp": "15"
+  },
+  {
+    "num_actmedico": "19531911",
+    "estanciaServicio": "27",
+    "estanciaHosp": "31"
+  },
+  {
+    "num_actmedico": "19589845",
+    "estanciaServicio": "12",
+    "estanciaHosp": "22"
+  },
+  {
+    "num_actmedico": "19562167",
+    "estanciaServicio": "26",
+    "estanciaHosp": "26"
+  },
+  {
+    "num_actmedico": "19711425",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19366021",
+    "estanciaServicio": "60",
+    "estanciaHosp": "60"
+  },
+  {
+    "num_actmedico": "19261701",
+    "estanciaServicio": "18",
+    "estanciaHosp": "75"
+  },
+  {
+    "num_actmedico": "19615101",
+    "estanciaServicio": "19",
+    "estanciaHosp": "19"
+  },
+  {
+    "num_actmedico": "19606106",
+    "estanciaServicio": "8",
+    "estanciaHosp": "20"
+  },
+  {
+    "num_actmedico": "19605402",
+    "estanciaServicio": "20",
+    "estanciaHosp": "20"
+  },
+  {
+    "num_actmedico": "19732214",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19662602",
+    "estanciaServicio": "11",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19711235",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19666976",
+    "estanciaServicio": "11",
+    "estanciaHosp": "11"
+  },
+  {
+    "num_actmedico": "19741162",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19676816",
+    "estanciaServicio": "8",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19588906",
+    "estanciaServicio": "22",
+    "estanciaHosp": "22"
+  },
+  {
+    "num_actmedico": "19662610",
+    "estanciaServicio": "11",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19627448",
+    "estanciaServicio": "16",
+    "estanciaHosp": "16"
+  },
+  {
+    "num_actmedico": "19741204",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19724001",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19716413",
+    "estanciaServicio": "4",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19654400",
+    "estanciaServicio": "13",
+    "estanciaHosp": "13"
+  },
+  {
+    "num_actmedico": "19704032",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19644692",
+    "estanciaServicio": "14",
+    "estanciaHosp": "14"
+  },
+  {
+    "num_actmedico": "19732756",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19717367",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19696321",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19704028",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19687405",
+    "estanciaServicio": "8",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19712952",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19712953",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19678261",
+    "estanciaServicio": "4",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19607100",
+    "estanciaServicio": "1",
+    "estanciaHosp": "20"
+  },
+  {
+    "num_actmedico": "19704029",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19704030",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19696324",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19732753",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19678260",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19687404",
+    "estanciaServicio": "8",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19712950",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19726442",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19520262",
+    "estanciaServicio": "7",
+    "estanciaHosp": "33"
+  },
+  {
+    "num_actmedico": "19668154",
+    "estanciaServicio": "11",
+    "estanciaHosp": "11"
+  },
+  {
+    "num_actmedico": "19664141",
+    "estanciaServicio": "12",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19687574",
+    "estanciaServicio": "8",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19678262",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19696780",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19717366",
+    "estanciaServicio": "1",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19732748",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19696752",
+    "estanciaServicio": "4",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19717885",
+    "estanciaServicio": "2",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19647185",
+    "estanciaServicio": "6",
+    "estanciaHosp": "14"
+  },
+  {
+    "num_actmedico": "19412633",
+    "estanciaServicio": "6",
+    "estanciaHosp": "54"
+  },
+  {
+    "num_actmedico": "19417068",
+    "estanciaServicio": "37",
+    "estanciaHosp": "52"
+  },
+  {
+    "num_actmedico": "19726662",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19712979",
+    "estanciaServicio": "4",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19713129",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19712849",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19712851",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19712855",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19712974",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19726663",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19704393",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19646479",
+    "estanciaServicio": "12",
+    "estanciaHosp": "14"
+  },
+  {
+    "num_actmedico": "19644867",
+    "estanciaServicio": "5",
+    "estanciaHosp": "14"
+  },
+  {
+    "num_actmedico": "19629137",
+    "estanciaServicio": "13",
+    "estanciaHosp": "15"
+  },
+  {
+    "num_actmedico": "19704391",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19712854",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19550521",
+    "estanciaServicio": "1",
+    "estanciaHosp": "29"
+  },
+  {
+    "num_actmedico": "19469181",
+    "estanciaServicio": "13",
+    "estanciaHosp": "43"
+  },
+  {
+    "num_actmedico": "19723619",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19734438",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19724782",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19741782",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19723613",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19731726",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19732264",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19731730",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19723612",
+    "estanciaServicio": "1",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19710833",
+    "estanciaServicio": "4",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19614464",
+    "estanciaServicio": "6",
+    "estanciaHosp": "19"
+  },
+  {
+    "num_actmedico": "19664342",
+    "estanciaServicio": "1",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19638302",
+    "estanciaServicio": "14",
+    "estanciaHosp": "15"
+  },
+  {
+    "num_actmedico": "19716585",
+    "estanciaServicio": "2",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19643666",
+    "estanciaServicio": "1",
+    "estanciaHosp": "14"
+  },
+  {
+    "num_actmedico": "19619402",
+    "estanciaServicio": "7",
+    "estanciaHosp": "18"
+  },
+  {
+    "num_actmedico": "19427345",
+    "estanciaServicio": "39",
+    "estanciaHosp": "49"
+  },
+  {
+    "num_actmedico": "19719394",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19724031",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19146918",
+    "estanciaServicio": "68",
+    "estanciaHosp": "91"
+  },
+  {
+    "num_actmedico": "19676650",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19711363",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19711376",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19531454",
+    "estanciaServicio": "18",
+    "estanciaHosp": "32"
+  },
+  {
+    "num_actmedico": "19626842",
+    "estanciaServicio": "16",
+    "estanciaHosp": "16"
+  },
+  {
+    "num_actmedico": "19638548",
+    "estanciaServicio": "1",
+    "estanciaHosp": "15"
+  },
+  {
+    "num_actmedico": "19724044",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19724079",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19733504",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19598075",
+    "estanciaServicio": "21",
+    "estanciaHosp": "21"
+  },
+  {
+    "num_actmedico": "19493496",
+    "estanciaServicio": "39",
+    "estanciaHosp": "39"
+  },
+  {
+    "num_actmedico": "19646148",
+    "estanciaServicio": "5",
+    "estanciaHosp": "14"
+  },
+  {
+    "num_actmedico": "19550337",
+    "estanciaServicio": "15",
+    "estanciaHosp": "29"
+  },
+  {
+    "num_actmedico": "19493166",
+    "estanciaServicio": "39",
+    "estanciaHosp": "40"
+  },
+  {
+    "num_actmedico": "19662358",
+    "estanciaServicio": "12",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19485474",
+    "estanciaServicio": "19",
+    "estanciaHosp": "41"
+  },
+  {
+    "num_actmedico": "19461694",
+    "estanciaServicio": "19",
+    "estanciaHosp": "44"
+  },
+  {
+    "num_actmedico": "19352359",
+    "estanciaServicio": "62",
+    "estanciaHosp": "62"
+  },
+  {
+    "num_actmedico": "19417610",
+    "estanciaServicio": "13",
+    "estanciaHosp": "51"
+  },
+  {
+    "num_actmedico": "19417456",
+    "estanciaServicio": "35",
+    "estanciaHosp": "52"
+  },
+  {
+    "num_actmedico": "19343570",
+    "estanciaServicio": "35",
+    "estanciaHosp": "63"
+  },
+  {
+    "num_actmedico": "19606604",
+    "estanciaServicio": "7",
+    "estanciaHosp": "20"
+  },
+  {
+    "num_actmedico": "19548346",
+    "estanciaServicio": "29",
+    "estanciaHosp": "29"
+  },
+  {
+    "num_actmedico": "19676682",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19497025",
+    "estanciaServicio": "15",
+    "estanciaHosp": "39"
+  },
+  {
+    "num_actmedico": "19702277",
+    "estanciaServicio": "1",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19635923",
+    "estanciaServicio": "15",
+    "estanciaHosp": "15"
+  },
+  {
+    "num_actmedico": "19694676",
+    "estanciaServicio": "6",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19652838",
+    "estanciaServicio": "13",
+    "estanciaHosp": "13"
+  },
+  {
+    "num_actmedico": "19591115",
+    "estanciaServicio": "13",
+    "estanciaHosp": "22"
+  },
+  {
+    "num_actmedico": "19556203",
+    "estanciaServicio": "7",
+    "estanciaHosp": "28"
+  },
+  {
+    "num_actmedico": "19664613",
+    "estanciaServicio": "1",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19613997",
+    "estanciaServicio": "1",
+    "estanciaHosp": "19"
+  },
+  {
+    "num_actmedico": "19687378",
+    "estanciaServicio": "8",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19615073",
+    "estanciaServicio": "8",
+    "estanciaHosp": "19"
+  },
+  {
+    "num_actmedico": "19732505",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19711395",
+    "estanciaServicio": "1",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19741019",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19655476",
+    "estanciaServicio": "12",
+    "estanciaHosp": "13"
+  },
+  {
+    "num_actmedico": "19732697",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19734413",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19678353",
+    "estanciaServicio": "8",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19710929",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19676879",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19581305",
+    "estanciaServicio": "8",
+    "estanciaHosp": "23"
+  },
+  {
+    "num_actmedico": "19532056",
+    "estanciaServicio": "2",
+    "estanciaHosp": "30"
+  },
+  {
+    "num_actmedico": "19733120",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19629127",
+    "estanciaServicio": "15",
+    "estanciaHosp": "16"
+  },
+  {
+    "num_actmedico": "19527094",
+    "estanciaServicio": "4",
+    "estanciaHosp": "33"
+  },
+  {
+    "num_actmedico": "19703785",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19731805",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19711468",
+    "estanciaServicio": "1",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19711457",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19654613",
+    "estanciaServicio": "1",
+    "estanciaHosp": "13"
+  },
+  {
+    "num_actmedico": "19734254",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19711394",
+    "estanciaServicio": "2",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19685345",
+    "estanciaServicio": "8",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19577863",
+    "estanciaServicio": "1",
+    "estanciaHosp": "23"
+  },
+  {
+    "num_actmedico": "19556410",
+    "estanciaServicio": "2",
+    "estanciaHosp": "27"
+  },
+  {
+    "num_actmedico": "19741909",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19724029",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19588200",
+    "estanciaServicio": "6",
+    "estanciaHosp": "22"
+  },
+  {
+    "num_actmedico": "19519076",
+    "estanciaServicio": "19",
+    "estanciaHosp": "34"
+  },
+  {
+    "num_actmedico": "19446272",
+    "estanciaServicio": "19",
+    "estanciaHosp": "47"
+  },
+  {
+    "num_actmedico": "19416880",
+    "estanciaServicio": "1",
+    "estanciaHosp": "53"
+  },
+  {
+    "num_actmedico": "19704562",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19717209",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19717210",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19695573",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19712449",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19731802",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19703778",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19741646",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19741649",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19668387",
+    "estanciaServicio": "10",
+    "estanciaHosp": "10"
+  },
+  {
+    "num_actmedico": "19732502",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19732497",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19711735",
+    "estanciaServicio": "2",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19668892",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19704636",
+    "estanciaServicio": "1",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19664329",
+    "estanciaServicio": "11",
+    "estanciaHosp": "11"
+  },
+  {
+    "num_actmedico": "19460321",
+    "estanciaServicio": "6",
+    "estanciaHosp": "43"
+  },
+  {
+    "num_actmedico": "19702520",
+    "estanciaServicio": "1",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19620541",
+    "estanciaServicio": "9",
+    "estanciaHosp": "16"
+  },
+  {
+    "num_actmedico": "19645431",
+    "estanciaServicio": "5",
+    "estanciaHosp": "14"
+  },
+  {
+    "num_actmedico": "19496903",
+    "estanciaServicio": "13",
+    "estanciaHosp": "39"
+  },
+  {
+    "num_actmedico": "19733435",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19661887",
+    "estanciaServicio": "12",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19717000",
+    "estanciaServicio": "1",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19711450",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19711451",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19695567",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19726551",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19628137",
+    "estanciaServicio": "1",
+    "estanciaHosp": "16"
+  },
+  {
+    "num_actmedico": "19627395",
+    "estanciaServicio": "16",
+    "estanciaHosp": "16"
+  },
+  {
+    "num_actmedico": "19635978",
+    "estanciaServicio": "15",
+    "estanciaHosp": "15"
+  },
+  {
+    "num_actmedico": "19607296",
+    "estanciaServicio": "9",
+    "estanciaHosp": "20"
+  },
+  {
+    "num_actmedico": "19605293",
+    "estanciaServicio": "8",
+    "estanciaHosp": "20"
+  },
+  {
+    "num_actmedico": "19504336",
+    "estanciaServicio": "19",
+    "estanciaHosp": "37"
+  },
+  {
+    "num_actmedico": "19129375",
+    "estanciaServicio": "12",
+    "estanciaHosp": "93"
+  },
+  {
+    "num_actmedico": "19726649",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19731077",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19676876",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19591692",
+    "estanciaServicio": "2",
+    "estanciaHosp": "22"
+  },
+  {
+    "num_actmedico": "19653753",
+    "estanciaServicio": "9",
+    "estanciaHosp": "13"
+  },
+  {
+    "num_actmedico": "19452143",
+    "estanciaServicio": "4",
+    "estanciaHosp": "45"
+  },
+  {
+    "num_actmedico": "19519323",
+    "estanciaServicio": "2",
+    "estanciaHosp": "34"
+  },
+  {
+    "num_actmedico": "19741049",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19713487",
+    "estanciaServicio": "1",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19732479",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19727103",
+    "estanciaServicio": "1",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19741038",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19684844",
+    "estanciaServicio": "8",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19717857",
+    "estanciaServicio": "1",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19620548",
+    "estanciaServicio": "1",
+    "estanciaHosp": "17"
+  },
+  {
+    "num_actmedico": "19676885",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19676883",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19734414",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19638041",
+    "estanciaServicio": "7",
+    "estanciaHosp": "15"
+  },
+  {
+    "num_actmedico": "19513912",
+    "estanciaServicio": "19",
+    "estanciaHosp": "36"
+  },
+  {
+    "num_actmedico": "19506031",
+    "estanciaServicio": "2",
+    "estanciaHosp": "37"
+  },
+  {
+    "num_actmedico": "19418027",
+    "estanciaServicio": "6",
+    "estanciaHosp": "51"
+  },
+  {
+    "num_actmedico": "19726641",
+    "estanciaServicio": "1",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19724033",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19676845",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19741043",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19676842",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19741651",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19677697",
+    "estanciaServicio": "6",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19703780",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19695569",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19663879",
+    "estanciaServicio": "4",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19626974",
+    "estanciaServicio": "16",
+    "estanciaHosp": "16"
+  },
+  {
+    "num_actmedico": "19713094",
+    "estanciaServicio": "2",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19685340",
+    "estanciaServicio": "2",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19687565",
+    "estanciaServicio": "8",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19695608",
+    "estanciaServicio": "5",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19741655",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19655985",
+    "estanciaServicio": "1",
+    "estanciaHosp": "13"
+  },
+  {
+    "num_actmedico": "19627367",
+    "estanciaServicio": "7",
+    "estanciaHosp": "16"
+  },
+  {
+    "num_actmedico": "19741021",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19676114",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19740963",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19725242",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19725694",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19644344",
+    "estanciaServicio": "2",
+    "estanciaHosp": "14"
+  },
+  {
+    "num_actmedico": "19469090",
+    "estanciaServicio": "22",
+    "estanciaHosp": "43"
+  },
+  {
+    "num_actmedico": "19666204",
+    "estanciaServicio": "5",
+    "estanciaHosp": "11"
+  },
+  {
+    "num_actmedico": "19702706",
+    "estanciaServicio": "2",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19702731",
+    "estanciaServicio": "2",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19694611",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19519149",
+    "estanciaServicio": "6",
+    "estanciaHosp": "34"
+  },
+  {
+    "num_actmedico": "19656578",
+    "estanciaServicio": "13",
+    "estanciaHosp": "13"
+  },
+  {
+    "num_actmedico": "19710718",
+    "estanciaServicio": "2",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19675569",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19723508",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19702660",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19684648",
+    "estanciaServicio": "8",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19656574",
+    "estanciaServicio": "13",
+    "estanciaHosp": "13"
+  },
+  {
+    "num_actmedico": "19647022",
+    "estanciaServicio": "14",
+    "estanciaHosp": "14"
+  },
+  {
+    "num_actmedico": "19656569",
+    "estanciaServicio": "13",
+    "estanciaHosp": "13"
+  },
+  {
+    "num_actmedico": "19675584",
+    "estanciaServicio": "6",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19710720",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19590194",
+    "estanciaServicio": "6",
+    "estanciaHosp": "21"
+  },
+  {
+    "num_actmedico": "19622281",
+    "estanciaServicio": "14",
+    "estanciaHosp": "18"
+  },
+  {
+    "num_actmedico": "19653889",
+    "estanciaServicio": "1",
+    "estanciaHosp": "13"
+  },
+  {
+    "num_actmedico": "19647034",
+    "estanciaServicio": "9",
+    "estanciaHosp": "14"
+  },
+  {
+    "num_actmedico": "19427904",
+    "estanciaServicio": "23",
+    "estanciaHosp": "49"
+  },
+  {
+    "num_actmedico": "19694605",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19620134",
+    "estanciaServicio": "1",
+    "estanciaHosp": "17"
+  },
+  {
+    "num_actmedico": "19668434",
+    "estanciaServicio": "9",
+    "estanciaHosp": "10"
+  },
+  {
+    "num_actmedico": "19703809",
+    "estanciaServicio": "5",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19735800",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19717219",
+    "estanciaServicio": "1",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19726788",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19619718",
+    "estanciaServicio": "2",
+    "estanciaHosp": "18"
+  },
+  {
+    "num_actmedico": "19616274",
+    "estanciaServicio": "8",
+    "estanciaHosp": "18"
+  },
+  {
+    "num_actmedico": "19418577",
+    "estanciaServicio": "15",
+    "estanciaHosp": "50"
+  },
+  {
+    "num_actmedico": "19723720",
+    "estanciaServicio": "1",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19572162",
+    "estanciaServicio": "6",
+    "estanciaHosp": "23"
+  },
+  {
+    "num_actmedico": "19175787",
+    "estanciaServicio": "61",
+    "estanciaHosp": "85"
+  },
+  {
+    "num_actmedico": "19734895",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19696903",
+    "estanciaServicio": "1",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19580472",
+    "estanciaServicio": "1",
+    "estanciaHosp": "23"
+  },
+  {
+    "num_actmedico": "19543571",
+    "estanciaServicio": "20",
+    "estanciaHosp": "29"
+  },
+  {
+    "num_actmedico": "19703814",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19723732",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19676654",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19694835",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19718729",
+    "estanciaServicio": "4",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19685237",
+    "estanciaServicio": "7",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19711188",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19723758",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19668362",
+    "estanciaServicio": "5",
+    "estanciaHosp": "10"
+  },
+  {
+    "num_actmedico": "19722124",
+    "estanciaServicio": "1",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19726905",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19702195",
+    "estanciaServicio": "2",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19565349",
+    "estanciaServicio": "10",
+    "estanciaHosp": "25"
+  },
+  {
+    "num_actmedico": "19569805",
+    "estanciaServicio": "6",
+    "estanciaHosp": "24"
+  },
+  {
+    "num_actmedico": "18842131",
+    "estanciaServicio": "77",
+    "estanciaHosp": "140"
+  },
+  {
+    "num_actmedico": "19741341",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19664278",
+    "estanciaServicio": "4",
+    "estanciaHosp": "11"
+  },
+  {
+    "num_actmedico": "19741335",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19726821",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19711238",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19705054",
+    "estanciaServicio": "1",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19734889",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19565332",
+    "estanciaServicio": "7",
+    "estanciaHosp": "25"
+  },
+  {
+    "num_actmedico": "19590205",
+    "estanciaServicio": "1",
+    "estanciaHosp": "22"
+  },
+  {
+    "num_actmedico": "19603464",
+    "estanciaServicio": "1",
+    "estanciaHosp": "20"
+  },
+  {
+    "num_actmedico": "19445602",
+    "estanciaServicio": "4",
+    "estanciaHosp": "46"
+  },
+  {
+    "num_actmedico": "19531358",
+    "estanciaServicio": "15",
+    "estanciaHosp": "32"
+  },
+  {
+    "num_actmedico": "19718577",
+    "estanciaServicio": "1",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19741588",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19741591",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19741597",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19669300",
+    "estanciaServicio": "2",
+    "estanciaHosp": "11"
+  },
+  {
+    "num_actmedico": "19723730",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19711174",
+    "estanciaServicio": "2",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19727734",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19687842",
+    "estanciaServicio": "2",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19711060",
+    "estanciaServicio": "1",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19717235",
+    "estanciaServicio": "1",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19527365",
+    "estanciaServicio": "7",
+    "estanciaHosp": "33"
+  },
+  {
+    "num_actmedico": "19730158",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19732157",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19696317",
+    "estanciaServicio": "2",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19726979",
+    "estanciaServicio": "1",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19718601",
+    "estanciaServicio": "4",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19556770",
+    "estanciaServicio": "6",
+    "estanciaHosp": "26"
+  },
+  {
+    "num_actmedico": "19733227",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19721321",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19726308",
+    "estanciaServicio": "1",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19730633",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19713110",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19740849",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19702278",
+    "estanciaServicio": "4",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19740680",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19515255",
+    "estanciaServicio": "2",
+    "estanciaHosp": "36"
+  },
+  {
+    "num_actmedico": "19656820",
+    "estanciaServicio": "7",
+    "estanciaHosp": "13"
+  },
+  {
+    "num_actmedico": "19507547",
+    "estanciaServicio": "2",
+    "estanciaHosp": "37"
+  },
+  {
+    "num_actmedico": "19206349",
+    "estanciaServicio": "69",
+    "estanciaHosp": "82"
+  },
+  {
+    "num_actmedico": "19723691",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19717247",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19717255",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19723599",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19680420",
+    "estanciaServicio": "1",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19740776",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19717243",
+    "estanciaServicio": "1",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19731551",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19570641",
+    "estanciaServicio": "1",
+    "estanciaHosp": "24"
+  },
+  {
+    "num_actmedico": "19475431",
+    "estanciaServicio": "42",
+    "estanciaHosp": "42"
+  },
+  {
+    "num_actmedico": "19359332",
+    "estanciaServicio": "54",
+    "estanciaHosp": "61"
+  },
+  {
+    "num_actmedico": "19347715",
+    "estanciaServicio": "37",
+    "estanciaHosp": "63"
+  },
+  {
+    "num_actmedico": "19713360",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19656031",
+    "estanciaServicio": "13",
+    "estanciaHosp": "13"
+  },
+  {
+    "num_actmedico": "19668459",
+    "estanciaServicio": "10",
+    "estanciaHosp": "10"
+  },
+  {
+    "num_actmedico": "19727582",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19735684",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19713588",
+    "estanciaServicio": "4",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19699315",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19689800",
+    "estanciaServicio": "7",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19617950",
+    "estanciaServicio": "10",
+    "estanciaHosp": "19"
+  },
+  {
+    "num_actmedico": "19639462",
+    "estanciaServicio": "15",
+    "estanciaHosp": "15"
+  },
+  {
+    "num_actmedico": "19639479",
+    "estanciaServicio": "15",
+    "estanciaHosp": "15"
+  },
+  {
+    "num_actmedico": "19518492",
+    "estanciaServicio": "35",
+    "estanciaHosp": "35"
+  },
+  {
+    "num_actmedico": "19515186",
+    "estanciaServicio": "16",
+    "estanciaHosp": "36"
+  },
+  {
+    "num_actmedico": "19718069",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19740730",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19723651",
+    "estanciaServicio": "1",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19734691",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19731541",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19731573",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19726888",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19687812",
+    "estanciaServicio": "1",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19697103",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19704846",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19367426",
+    "estanciaServicio": "57",
+    "estanciaHosp": "59"
+  },
+  {
+    "num_actmedico": "19741164",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19727223",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19704536",
+    "estanciaServicio": "1",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19717272",
+    "estanciaServicio": "2",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19699324",
+    "estanciaServicio": "2",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19687837",
+    "estanciaServicio": "8",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19727194",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19735674",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19699108",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19631276",
+    "estanciaServicio": "16",
+    "estanciaHosp": "16"
+  },
+  {
+    "num_actmedico": "19718063",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19719100",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19741157",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19732363",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19717275",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19668456",
+    "estanciaServicio": "10",
+    "estanciaHosp": "10"
+  },
+  {
+    "num_actmedico": "19644284",
+    "estanciaServicio": "14",
+    "estanciaHosp": "14"
+  },
+  {
+    "num_actmedico": "19717274",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19680373",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19656946",
+    "estanciaServicio": "13",
+    "estanciaHosp": "13"
+  },
+  {
+    "num_actmedico": "19668427",
+    "estanciaServicio": "10",
+    "estanciaHosp": "10"
+  },
+  {
+    "num_actmedico": "19590712",
+    "estanciaServicio": "19",
+    "estanciaHosp": "22"
+  },
+  {
+    "num_actmedico": "19697119",
+    "estanciaServicio": "4",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19697246",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19732370",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19678416",
+    "estanciaServicio": "8",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19717270",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19727247",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19678417",
+    "estanciaServicio": "8",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19697203",
+    "estanciaServicio": "4",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19687816",
+    "estanciaServicio": "8",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19668453",
+    "estanciaServicio": "10",
+    "estanciaHosp": "10"
+  },
+  {
+    "num_actmedico": "19668460",
+    "estanciaServicio": "10",
+    "estanciaHosp": "10"
+  },
+  {
+    "num_actmedico": "19664140",
+    "estanciaServicio": "12",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19702474",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19727061",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19557623",
+    "estanciaServicio": "25",
+    "estanciaHosp": "27"
+  },
+  {
+    "num_actmedico": "19428781",
+    "estanciaServicio": "49",
+    "estanciaHosp": "49"
+  },
+  {
+    "num_actmedico": "19519060",
+    "estanciaServicio": "25",
+    "estanciaHosp": "34"
+  },
+  {
+    "num_actmedico": "19515964",
+    "estanciaServicio": "22",
+    "estanciaHosp": "36"
+  },
+  {
+    "num_actmedico": "19499573",
+    "estanciaServicio": "1",
+    "estanciaHosp": "38"
+  },
+  {
+    "num_actmedico": "19713300",
+    "estanciaServicio": "2",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19542194",
+    "estanciaServicio": "30",
+    "estanciaHosp": "30"
+  },
+  {
+    "num_actmedico": "19449759",
+    "estanciaServicio": "41",
+    "estanciaHosp": "45"
+  },
+  {
+    "num_actmedico": "19717254",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19064883",
+    "estanciaServicio": "41",
+    "estanciaHosp": "104"
+  },
+  {
+    "num_actmedico": "19375354",
+    "estanciaServicio": "57",
+    "estanciaHosp": "58"
+  },
+  {
+    "num_actmedico": "19665837",
+    "estanciaServicio": "1",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19665842",
+    "estanciaServicio": "12",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19727556",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19699289",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19717241",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19713583",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19717264",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19680401",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19727534",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19699303",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19689901",
+    "estanciaServicio": "8",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19680380",
+    "estanciaServicio": "8",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19665828",
+    "estanciaServicio": "11",
+    "estanciaHosp": "11"
+  },
+  {
+    "num_actmedico": "19665844",
+    "estanciaServicio": "11",
+    "estanciaHosp": "11"
+  },
+  {
+    "num_actmedico": "19669614",
+    "estanciaServicio": "11",
+    "estanciaHosp": "11"
+  },
+  {
+    "num_actmedico": "19669674",
+    "estanciaServicio": "10",
+    "estanciaHosp": "10"
+  },
+  {
+    "num_actmedico": "19717265",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19566540",
+    "estanciaServicio": "25",
+    "estanciaHosp": "25"
+  },
+  {
+    "num_actmedico": "19622768",
+    "estanciaServicio": "17",
+    "estanciaHosp": "17"
+  },
+  {
+    "num_actmedico": "19631396",
+    "estanciaServicio": "16",
+    "estanciaHosp": "16"
+  },
+  {
+    "num_actmedico": "19631399",
+    "estanciaServicio": "12",
+    "estanciaHosp": "16"
+  },
+  {
+    "num_actmedico": "19647045",
+    "estanciaServicio": "6",
+    "estanciaHosp": "14"
+  },
+  {
+    "num_actmedico": "19582821",
+    "estanciaServicio": "16",
+    "estanciaHosp": "23"
+  },
+  {
+    "num_actmedico": "19462649",
+    "estanciaServicio": "16",
+    "estanciaHosp": "44"
+  },
+  {
+    "num_actmedico": "19677987",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19662780",
+    "estanciaServicio": "12",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19716104",
+    "estanciaServicio": "4",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19705682",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19702275",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19684789",
+    "estanciaServicio": "8",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19730290",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19734442",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19724811",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19716127",
+    "estanciaServicio": "1",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19696723",
+    "estanciaServicio": "6",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19654651",
+    "estanciaServicio": "12",
+    "estanciaHosp": "13"
+  },
+  {
+    "num_actmedico": "19740335",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19722628",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19712034",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19727422",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19724972",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19711734",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19716629",
+    "estanciaServicio": "4",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19686086",
+    "estanciaServicio": "8",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19702349",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19741293",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19712040",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19702364",
+    "estanciaServicio": "5",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19712943",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19732063",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19702361",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19702358",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19722440",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19722449",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19710830",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19740338",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19735410",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19740318",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19732058",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19668326",
+    "estanciaServicio": "8",
+    "estanciaHosp": "10"
+  },
+  {
+    "num_actmedico": "19726607",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19734331",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19717835",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19720897",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19734367",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19726520",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19570112",
+    "estanciaServicio": "23",
+    "estanciaHosp": "23"
+  },
+  {
+    "num_actmedico": "19614750",
+    "estanciaServicio": "19",
+    "estanciaHosp": "19"
+  },
+  {
+    "num_actmedico": "19608188",
+    "estanciaServicio": "19",
+    "estanciaHosp": "19"
+  },
+  {
+    "num_actmedico": "19724868",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19664259",
+    "estanciaServicio": "11",
+    "estanciaHosp": "11"
+  },
+  {
+    "num_actmedico": "19709843",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19646190",
+    "estanciaServicio": "2",
+    "estanciaHosp": "14"
+  },
+  {
+    "num_actmedico": "19742109",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19717369",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19711671",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19730679",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19680957",
+    "estanciaServicio": "4",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19723059",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19676430",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19717711",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19726619",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19724742",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19734393",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19726472",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19722113",
+    "estanciaServicio": "1",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19727880",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19724415",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19729888",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19720969",
+    "estanciaServicio": "1",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19711379",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19676274",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19696682",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19724958",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19713061",
+    "estanciaServicio": "1",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19726471",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19731754",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19716247",
+    "estanciaServicio": "4",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19579801",
+    "estanciaServicio": "7",
+    "estanciaHosp": "23"
+  },
+  {
+    "num_actmedico": "19517736",
+    "estanciaServicio": "35",
+    "estanciaHosp": "35"
+  },
+  {
+    "num_actmedico": "19712887",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19692440",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19722128",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19722146",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19726539",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19734230",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19726626",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19717780",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19742524",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19726613",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19702796",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19717858",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19716982",
+    "estanciaServicio": "4",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19726468",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19726590",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19588065",
+    "estanciaServicio": "22",
+    "estanciaHosp": "22"
+  },
+  {
+    "num_actmedico": "19668606",
+    "estanciaServicio": "10",
+    "estanciaHosp": "10"
+  },
+  {
+    "num_actmedico": "19726462",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19685447",
+    "estanciaServicio": "8",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19716203",
+    "estanciaServicio": "3",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19691019",
+    "estanciaServicio": "4",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19742427",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19704531",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19620037",
+    "estanciaServicio": "3",
+    "estanciaHosp": "17"
+  },
+  {
+    "num_actmedico": "19620322",
+    "estanciaServicio": "14",
+    "estanciaHosp": "17"
+  },
+  {
+    "num_actmedico": "19620022",
+    "estanciaServicio": "5",
+    "estanciaHosp": "17"
+  },
+  {
+    "num_actmedico": "19737925",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19704619",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19721786",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19732468",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19734318",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19717138",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19720523",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19716701",
+    "estanciaServicio": "4",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19734389",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19727416",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19724626",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19717788",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19685241",
+    "estanciaServicio": "8",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19704447",
+    "estanciaServicio": "5",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19685506",
+    "estanciaServicio": "8",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19723833",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19704479",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19724580",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19725341",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19651233",
+    "estanciaServicio": "2",
+    "estanciaHosp": "13"
+  },
+  {
+    "num_actmedico": "19712019",
+    "estanciaServicio": "4",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19703537",
+    "estanciaServicio": "2",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19704524",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19730309",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19732857",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19733288",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19678298",
+    "estanciaServicio": "7",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19677861",
+    "estanciaServicio": "8",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19627214",
+    "estanciaServicio": "16",
+    "estanciaHosp": "16"
+  },
+  {
+    "num_actmedico": "19664263",
+    "estanciaServicio": "1",
+    "estanciaHosp": "11"
+  },
+  {
+    "num_actmedico": "19646153",
+    "estanciaServicio": "14",
+    "estanciaHosp": "14"
+  },
+  {
+    "num_actmedico": "19654822",
+    "estanciaServicio": "13",
+    "estanciaHosp": "13"
+  },
+  {
+    "num_actmedico": "19436662",
+    "estanciaServicio": "12",
+    "estanciaHosp": "48"
+  },
+  {
+    "num_actmedico": "19444734",
+    "estanciaServicio": "4",
+    "estanciaHosp": "47"
+  },
+  {
+    "num_actmedico": "19459571",
+    "estanciaServicio": "44",
+    "estanciaHosp": "44"
+  },
+  {
+    "num_actmedico": "19712002",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "16689932",
+    "estanciaServicio": "115",
+    "estanciaHosp": "471"
+  },
+  {
+    "num_actmedico": "19664227",
+    "estanciaServicio": "12",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19717090",
+    "estanciaServicio": "1",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19664204",
+    "estanciaServicio": "12",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19605532",
+    "estanciaServicio": "20",
+    "estanciaHosp": "20"
+  },
+  {
+    "num_actmedico": "19418089",
+    "estanciaServicio": "16",
+    "estanciaHosp": "51"
+  },
+  {
+    "num_actmedico": "19740069",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19741461",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19716819",
+    "estanciaServicio": "4",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19732921",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19664213",
+    "estanciaServicio": "12",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19725954",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19731236",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19724935",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19703997",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19704253",
+    "estanciaServicio": "4",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19712093",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19740049",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19733477",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19668139",
+    "estanciaServicio": "11",
+    "estanciaHosp": "11"
+  },
+  {
+    "num_actmedico": "19564519",
+    "estanciaServicio": "26",
+    "estanciaHosp": "26"
+  },
+  {
+    "num_actmedico": "19460479",
+    "estanciaServicio": "40",
+    "estanciaHosp": "43"
+  },
+  {
+    "num_actmedico": "19467735",
+    "estanciaServicio": "36",
+    "estanciaHosp": "43"
+  },
+  {
+    "num_actmedico": "19418001",
+    "estanciaServicio": "16",
+    "estanciaHosp": "51"
+  },
+  {
+    "num_actmedico": "19417411",
+    "estanciaServicio": "3",
+    "estanciaHosp": "52"
+  },
+  {
+    "num_actmedico": "19403596",
+    "estanciaServicio": "30",
+    "estanciaHosp": "55"
+  },
+  {
+    "num_actmedico": "18901089",
+    "estanciaServicio": "30",
+    "estanciaHosp": "129"
+  },
+  {
+    "num_actmedico": "19696552",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19664209",
+    "estanciaServicio": "12",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19713092",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19704435",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19732066",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19741051",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19703699",
+    "estanciaServicio": "5",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19685696",
+    "estanciaServicio": "1",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19668201",
+    "estanciaServicio": "8",
+    "estanciaHosp": "11"
+  },
+  {
+    "num_actmedico": "19724635",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19696077",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19629424",
+    "estanciaServicio": "16",
+    "estanciaHosp": "16"
+  },
+  {
+    "num_actmedico": "19734588",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19741648",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19708528",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19717760",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19724737",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19710587",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19714003",
+    "estanciaServicio": "1",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "18703231",
+    "estanciaServicio": "23",
+    "estanciaHosp": "161"
+  },
+  {
+    "num_actmedico": "19195210",
+    "estanciaServicio": "54",
+    "estanciaHosp": "84"
+  },
+  {
+    "num_actmedico": "19718036",
+    "estanciaServicio": "1",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19718049",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19727066",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19727122",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19724727",
+    "estanciaServicio": "1",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19288157",
+    "estanciaServicio": "4",
+    "estanciaHosp": "70"
+  },
+  {
+    "num_actmedico": "19185285",
+    "estanciaServicio": "1",
+    "estanciaHosp": "85"
+  },
+  {
+    "num_actmedico": "19366873",
+    "estanciaServicio": "55",
+    "estanciaHosp": "60"
+  },
+  {
+    "num_actmedico": "19737485",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19718023",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19741661",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19734598",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19741625",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19726072",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19717463",
+    "estanciaServicio": "2",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19703591",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19732722",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19685774",
+    "estanciaServicio": "8",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19685652",
+    "estanciaServicio": "2",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19707521",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19692176",
+    "estanciaServicio": "7",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19569446",
+    "estanciaServicio": "25",
+    "estanciaHosp": "25"
+  },
+  {
+    "num_actmedico": "19638197",
+    "estanciaServicio": "1",
+    "estanciaHosp": "15"
+  },
+  {
+    "num_actmedico": "19730644",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19717428",
+    "estanciaServicio": "3",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19678438",
+    "estanciaServicio": "5",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19712893",
+    "estanciaServicio": "1",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19736119",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19362313",
+    "estanciaServicio": "60",
+    "estanciaHosp": "61"
+  },
+  {
+    "num_actmedico": "19416919",
+    "estanciaServicio": "33",
+    "estanciaHosp": "53"
+  },
+  {
+    "num_actmedico": "19114063",
+    "estanciaServicio": "19",
+    "estanciaHosp": "96"
+  },
+  {
+    "num_actmedico": "19218930",
+    "estanciaServicio": "79",
+    "estanciaHosp": "80"
+  },
+  {
+    "num_actmedico": "19367471",
+    "estanciaServicio": "5",
+    "estanciaHosp": "59"
+  },
+  {
+    "num_actmedico": "18554377",
+    "estanciaServicio": "186",
+    "estanciaHosp": "186"
+  },
+  {
+    "num_actmedico": "19737150",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19708073",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19733682",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19696298",
+    "estanciaServicio": "1",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19716891",
+    "estanciaServicio": "1",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19725020",
+    "estanciaServicio": "1",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19668284",
+    "estanciaServicio": "9",
+    "estanciaHosp": "10"
+  },
+  {
+    "num_actmedico": "19726493",
+    "estanciaServicio": "1",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19673432",
+    "estanciaServicio": "9",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19667816",
+    "estanciaServicio": "11",
+    "estanciaHosp": "11"
+  },
+  {
+    "num_actmedico": "19541410",
+    "estanciaServicio": "29",
+    "estanciaHosp": "29"
+  },
+  {
+    "num_actmedico": "19569745",
+    "estanciaServicio": "6",
+    "estanciaHosp": "24"
+  },
+  {
+    "num_actmedico": "19629132",
+    "estanciaServicio": "15",
+    "estanciaHosp": "15"
+  },
+  {
+    "num_actmedico": "19629130",
+    "estanciaServicio": "15",
+    "estanciaHosp": "15"
+  },
+  {
+    "num_actmedico": "19598012",
+    "estanciaServicio": "21",
+    "estanciaHosp": "21"
+  },
+  {
+    "num_actmedico": "19604317",
+    "estanciaServicio": "20",
+    "estanciaHosp": "20"
+  },
+  {
+    "num_actmedico": "19514316",
+    "estanciaServicio": "11",
+    "estanciaHosp": "36"
+  },
+  {
+    "num_actmedico": "19464711",
+    "estanciaServicio": "43",
+    "estanciaHosp": "43"
+  },
+  {
+    "num_actmedico": "19076262",
+    "estanciaServicio": "4",
+    "estanciaHosp": "101"
+  },
+  {
+    "num_actmedico": "19017786",
+    "estanciaServicio": "30",
+    "estanciaHosp": "110"
+  },
+  {
+    "num_actmedico": "19367231",
+    "estanciaServicio": "35",
+    "estanciaHosp": "59"
+  },
+  {
+    "num_actmedico": "19214180",
+    "estanciaServicio": "70",
+    "estanciaHosp": "82"
+  },
+  {
+    "num_actmedico": "19702248",
+    "estanciaServicio": "1",
+    "estanciaHosp": "6"
+  },
+  {
+    "num_actmedico": "19519399",
+    "estanciaServicio": "28",
+    "estanciaHosp": "34"
+  },
+  {
+    "num_actmedico": "19361393",
+    "estanciaServicio": "23",
+    "estanciaHosp": "61"
+  },
+  {
+    "num_actmedico": "19342435",
+    "estanciaServicio": "6",
+    "estanciaHosp": "63"
+  },
+  {
+    "num_actmedico": "19255185",
+    "estanciaServicio": "11",
+    "estanciaHosp": "76"
+  },
+  {
+    "num_actmedico": "19717510",
+    "estanciaServicio": "1",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19708209",
+    "estanciaServicio": "1",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19686779",
+    "estanciaServicio": "7",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19717809",
+    "estanciaServicio": "1",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19659320",
+    "estanciaServicio": "9",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19677395",
+    "estanciaServicio": "2",
+    "estanciaHosp": "9"
+  },
+  {
+    "num_actmedico": "19737266",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19570070",
+    "estanciaServicio": "16",
+    "estanciaHosp": "23"
+  },
+  {
+    "num_actmedico": "19569736",
+    "estanciaServicio": "11",
+    "estanciaHosp": "24"
+  },
+  {
+    "num_actmedico": "19550230",
+    "estanciaServicio": "16",
+    "estanciaHosp": "28"
+  },
+  {
+    "num_actmedico": "19620228",
+    "estanciaServicio": "1",
+    "estanciaHosp": "17"
+  },
+  {
+    "num_actmedico": "19580546",
+    "estanciaServicio": "9",
+    "estanciaHosp": "23"
+  },
+  {
+    "num_actmedico": "19556335",
+    "estanciaServicio": "1",
+    "estanciaHosp": "27"
+  },
+  {
+    "num_actmedico": "19532091",
+    "estanciaServicio": "2",
+    "estanciaHosp": "30"
+  },
+  {
+    "num_actmedico": "19545978",
+    "estanciaServicio": "4",
+    "estanciaHosp": "29"
+  },
+  {
+    "num_actmedico": "19607091",
+    "estanciaServicio": "2",
+    "estanciaHosp": "20"
+  },
+  {
+    "num_actmedico": "19418730",
+    "estanciaServicio": "16",
+    "estanciaHosp": "49"
+  },
+  {
+    "num_actmedico": "19527621",
+    "estanciaServicio": "18",
+    "estanciaHosp": "32"
+  },
+  {
+    "num_actmedico": "19460312",
+    "estanciaServicio": "42",
+    "estanciaHosp": "43"
+  },
+  {
+    "num_actmedico": "19717604",
+    "estanciaServicio": "2",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19734111",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19734258",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19726053",
+    "estanciaServicio": "1",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19714302",
+    "estanciaServicio": "1",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19726504",
+    "estanciaServicio": "1",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19722398",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19726616",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19717688",
+    "estanciaServicio": "2",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19729251",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19717817",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19717820",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19684179",
+    "estanciaServicio": "7",
+    "estanciaHosp": "8"
+  },
+  {
+    "num_actmedico": "19716767",
+    "estanciaServicio": "3",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19704564",
+    "estanciaServicio": "5",
+    "estanciaHosp": "5"
+  },
+  {
+    "num_actmedico": "19668262",
+    "estanciaServicio": "6",
+    "estanciaHosp": "11"
+  },
+  {
+    "num_actmedico": "19717583",
+    "estanciaServicio": "2",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19734342",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19717742",
+    "estanciaServicio": "2",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19731264",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19720591",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19741561",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19687504",
+    "estanciaServicio": "1",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19742316",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19734374",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19734392",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19714267",
+    "estanciaServicio": "1",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19470761",
+    "estanciaServicio": "5",
+    "estanciaHosp": "42"
+  },
+  {
+    "num_actmedico": "19661040",
+    "estanciaServicio": "2",
+    "estanciaHosp": "12"
+  },
+  {
+    "num_actmedico": "19713069",
+    "estanciaServicio": "2",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19713083",
+    "estanciaServicio": "2",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19713142",
+    "estanciaServicio": "2",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19717587",
+    "estanciaServicio": "2",
+    "estanciaHosp": "3"
+  },
+  {
+    "num_actmedico": "19719657",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19723900",
+    "estanciaServicio": "1",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19717977",
+    "estanciaServicio": "2",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19734372",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19728229",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19728256",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19687501",
+    "estanciaServicio": "1",
+    "estanciaHosp": "7"
+  },
+  {
+    "num_actmedico": "19726488",
+    "estanciaServicio": "1",
+    "estanciaHosp": "2"
+  },
+  {
+    "num_actmedico": "19726533",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19735707",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19735713",
+    "estanciaServicio": "1",
+    "estanciaHosp": "1"
+  },
+  {
+    "num_actmedico": "19602772",
+    "estanciaServicio": "20",
+    "estanciaHosp": "20"
+  },
+  {
+    "num_actmedico": "19713744",
+    "estanciaServicio": "4",
+    "estanciaHosp": "4"
+  },
+  {
+    "num_actmedico": "19702539",
+    "estanciaServicio": "6",
+    "estanciaHosp": "6"
+  }
+]
